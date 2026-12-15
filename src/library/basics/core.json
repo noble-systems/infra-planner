@@ -1,0 +1,117 @@
+{
+  "area-account": {
+    "q": "What is an AWS account?",
+    "a": "An AWS account is the container for everything you create in AWS, such as a database or a storage bucket. Each account has its own bill and its own users and permissions. By default, nobody in one account can get at another account's resources, so teams often give each environment its own account.",
+    "more": "https://docs.aws.amazon.com/accounts/latest/reference/accounts-welcome.html"
+  },
+  "area-region": {
+    "q": "What is a Region?",
+    "a": "A Region is one area of the world where AWS runs data centers, such as us-west-2 in Oregon. Each Region has at least three Availability Zones and is kept apart from the others: AWS doesn't copy your resources to another Region unless you set that up. A database or a VPC lives in one Region, while a few services, such as IAM and Route 53, are global.",
+    "more": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+  },
+  "area-az": {
+    "q": "What is an Availability Zone?",
+    "a": "An Availability Zone is one or more data centers in a Region, with redundant power and networking. A Region's zones sit many kilometers apart, all within 100 km (60 miles) of each other, and are joined by fast, dedicated links. If every part has a copy in a second zone, the app can keep running when one zone has a power cut or a flood.",
+    "more": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+  },
+  "area-vpc": {
+    "q": "What is a VPC?",
+    "a": "A VPC (virtual private cloud) is your own private network inside AWS. You choose its address range, split it into subnets and set where traffic can go, much like a network in your own data center, except AWS runs the hardware. A VPC you create starts with no way in from the internet until you add one, such as an internet gateway.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+  },
+  "area-public": {
+    "q": "What is a public subnet?",
+    "a": "A subnet is a slice of a VPC's addresses, and it sits in one Availability Zone. A public subnet's route table sends internet traffic to the internet gateway, so anything in it with a public address can reach the internet and be reached from it, as far as its security group allows. Things that face the internet, such as a load balancer, go here.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html"
+  },
+  "area-private": {
+    "q": "What is a private subnet?",
+    "a": "A private subnet has no route to the internet gateway, so nothing on the internet can connect straight to what's inside, even to something with a public address. Requests from the internet get in through something in a public subnet, such as a load balancer. Things inside can still open connections out through a NAT gateway, if the route table sends them there.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html"
+  },
+  "res-amazon-vpc-internet-gateway": {
+    "q": "What is an internet gateway?",
+    "a": "An internet gateway connects a VPC to the internet. Once it's attached, any subnet whose route table points at it is a public subnet. AWS scales it and keeps it redundant, so there's nothing to size, and it costs nothing by itself.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html"
+  },
+  "res-amazon-vpc-nat-gateway": {
+    "q": "What is a NAT gateway?",
+    "a": "A NAT gateway lets things in private subnets open connections out to the internet, such as calls to an email API, while nothing on the internet can start a connection to them. Outside services see the NAT gateway's public address instead of theirs. AWS charges for each hour it runs and each gigabyte it handles.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+  },
+  "area-security": {
+    "q": "What is a security group?",
+    "a": "A security group is a firewall attached to a resource, such as a load balancer or a database. Its rules list the traffic that may come in, for example port 5432 from the app servers' security group, and everything else coming in is dropped. Replies to allowed traffic get through on their own.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html"
+  },
+  "svc-amazon-route-53": {
+    "q": "What is Route 53?",
+    "a": "Route 53 is AWS's DNS service. DNS is the internet's phone book: it turns a name like `api.example.com` into the IP addresses that computers connect to. Route 53 can also register domain names and check whether servers are up.",
+    "more": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html"
+  },
+  "svc-aws-waf": {
+    "q": "What is AWS WAF?",
+    "a": "WAF stands for web application firewall. It checks each web request before your app gets it, against rules such as known attack patterns or a limit on how many requests one address can send. A request that hits a block rule is refused, by default with a 403 error. A security group goes by addresses and ports; WAF also reads the request itself: its path, its headers and the start of its body.",
+    "more": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html"
+  },
+  "res-elastic-load-balancing-application-load-balancer": {
+    "q": "What is an Application Load Balancer?",
+    "a": "A load balancer is the single front door for an app that runs on several servers. Clients connect to it, and it hands each request to one of the servers, normally skipping any that fail its health checks. Servers can be added or removed without clients noticing. An Application Load Balancer understands HTTP, so it can also route requests by path or hostname.",
+    "more": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html"
+  },
+  "svc-aws-certificate-manager": {
+    "q": "What is AWS Certificate Manager?",
+    "a": "A TLS certificate proves that a server really is `api.example.com`, and HTTPS needs one to set up its encryption. ACM issues these certificates and renews them automatically while they're in use. Public certificates used with AWS services, such as a load balancer, are free.",
+    "more": "https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html"
+  },
+  "svc-amazon-elastic-container-service": {
+    "q": "What is Amazon ECS?",
+    "a": "ECS (Elastic Container Service) runs containers for you. A task definition names the image and sets the container's CPU, memory and environment, and each running copy of it is a task. A service keeps a set number of tasks running, starting a new one whenever one stops. When you deploy, it swaps the old tasks for new ones.",
+    "more": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html"
+  },
+  "svc-amazon-elastic-container-registry": {
+    "q": "What is Amazon ECR?",
+    "a": "ECR (Elastic Container Registry) is AWS's store for container images, like a private Docker Hub. You push a built image to it, and ECS pulls the image from it when it starts a task. IAM decides who can push and pull.",
+    "more": "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html"
+  },
+  "svc-amazon-rds": {
+    "q": "What is Amazon RDS?",
+    "a": "RDS (Relational Database Service) runs a database such as PostgreSQL for you. AWS installs and patches the database software and the operating system under it, takes backups and, if you turn on Multi-AZ, fails over to a standby copy in another zone. You connect to it the way you'd connect to any PostgreSQL server. You pick the instance size and pay mainly for the time it runs and the storage it uses.",
+    "more": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html"
+  },
+  "svc-amazon-simple-storage-service": {
+    "q": "What is Amazon S3?",
+    "a": "S3 (Simple Storage Service) stores files, which it calls objects, in containers called buckets. Programs save and fetch each file by name over HTTPS, there's no disk to size, and you pay for the space used plus requests and data sent out. New buckets are private: nobody outside the account can read them unless someone grants access.",
+    "more": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
+  },
+  "svc-aws-key-management-service": {
+    "q": "What is AWS KMS?",
+    "a": "KMS (Key Management Service) holds the encryption keys that protect data in other services, such as an RDS database. The keys never leave KMS unencrypted, and each key's policy decides who and which services may use it. By default, CloudTrail logs every use of a key.",
+    "more": "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+  },
+  "svc-aws-secrets-manager": {
+    "q": "What is Secrets Manager?",
+    "a": "Secrets Manager stores passwords, API keys and other secrets, so they don't have to sit in code or config files. A program fetches a secret when it needs it, and IAM decides who can read each one. Secrets Manager can also change a password on a schedule, and CloudTrail logs each time a secret is read.",
+    "more": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html"
+  },
+  "res-aws-systems-manager-parameter-store": {
+    "q": "What is Parameter Store?",
+    "a": "Parameter Store, part of AWS Systems Manager, keeps settings as named values, such as a bucket name or a URL, for programs and deploys to read. A value can be plain text or encrypted, though AWS recommends Secrets Manager for real secrets. Standard parameters cost nothing extra.",
+    "more": "https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html"
+  },
+  "svc-amazon-cloudwatch": {
+    "q": "What is CloudWatch?",
+    "a": "CloudWatch collects logs and measurements, such as CPU use or error counts, from AWS services and from your own code. You can search the logs, graph the numbers on dashboards, and set alarms that alert someone when a number crosses a line you pick.",
+    "more": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html"
+  },
+  "svc-aws-cloudtrail": {
+    "q": "What is CloudTrail?",
+    "a": "CloudTrail is AWS's audit log. When a person, a role or an AWS service calls AWS to manage something, such as starting a task or changing a permission, CloudTrail records who did what, and when. The last 90 days of these events can be searched in the console at no charge.",
+    "more": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html"
+  },
+  "svc-aws-identity-and-access-management": {
+    "q": "What is IAM?",
+    "a": "IAM (Identity and Access Management) decides who can do what in AWS. Permissions are written as policies, such as \"may read files in this bucket\", and attached to people or roles. A role is a set of permissions that a service or a deploy job takes on for a while, with short-lived credentials instead of a permanent key.",
+    "more": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html"
+  }
+}

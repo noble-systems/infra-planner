@@ -1,0 +1,102 @@
+{
+  "svc-aws-codepipeline": {
+    "q": "What is AWS CodePipeline?",
+    "a": "CodePipeline runs the steps that take a code change from the repository to the people using the app. In AWS's example, it notices when a developer commits a change, builds the code, runs the tests and deploys it to a staging server. More tests run there, and once a person approves, the same code goes to production. It can deploy to servers through CodeDeploy, or to containers through Amazon ECS.",
+    "more": "https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome-introducing.html"
+  },
+  "svc-aws-codebuild": {
+    "q": "What is AWS CodeBuild?",
+    "a": "CodeBuild is a build service that AWS runs, so you don't need build servers of your own. It compiles your source code, runs the unit tests and produces files that are ready to deploy, in environments already set up for popular languages and build tools such as Maven and Gradle. You pay for the build minutes you use. CodePipeline can run it as the build or test step of a pipeline.",
+    "more": "https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html"
+  },
+  "svc-aws-codedeploy": {
+    "q": "What is AWS CodeDeploy?",
+    "a": "CodeDeploy rolls out a new version of an app to EC2 servers, servers in your own data center, Lambda functions or ECS services. On servers it can update a batch at a time, stopping the app on each one, installing the new version and starting it again. A blue/green deployment instead starts the new version next to the old one and moves traffic over when you're ready. If there are errors, CodeDeploy can stop and roll back.",
+    "more": "https://docs.aws.amazon.com/codedeploy/latest/userguide/welcome.html"
+  },
+  "svc-aws-cloud-development-kit": {
+    "q": "What is the AWS CDK?",
+    "a": "The CDK (Cloud Development Kit) lets you define AWS infrastructure, such as a VPC or a container service, in code written in a language like TypeScript or Python. The CDK turns that code into an AWS CloudFormation template, and CloudFormation creates or updates the resources to match. Ready-made building blocks called constructs do a lot in a few lines: AWS's own example, a load-balanced container service, is one short class that becomes a template of more than 500 lines.",
+    "more": "https://docs.aws.amazon.com/cdk/v2/guide/home.html"
+  },
+  "svc-aws-command-line-interface": {
+    "q": "What is the AWS CLI?",
+    "a": "The AWS CLI (Command Line Interface) is a program called `aws` that you run from a command-line shell, such as bash on Linux or macOS, or PowerShell on Windows. Its commands do the same jobs as the browser-based AWS console, by calling the public APIs of AWS services directly. So instead of clicking through the console, you can type a command, or put a series of them in a shell script.",
+    "more": "https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html"
+  },
+  "svc-aws-codeartifact": {
+    "q": "What is AWS CodeArtifact?",
+    "a": "CodeArtifact is a private package registry, like having your own npm registry. Tools such as npm, pip and Maven install packages from it and publish to it, so teams can share their own libraries between projects. It can also connect to a public registry such as PyPI, fetching a package the first time it's asked for and keeping a copy for later builds. Using it takes a token made from your AWS credentials, and its packages can't be made public.",
+    "more": "https://docs.aws.amazon.com/codeartifact/latest/ug/welcome.html"
+  },
+  "svc-aws-amplify": {
+    "q": "What is AWS Amplify?",
+    "a": "Amplify hosts web apps built with frameworks like Next.js, React or Vue.js, straight from a Git repository. Once a branch is connected, Amplify builds the app and puts it on AWS's global content delivery network (CDN), then builds and deploys it again as new code is pushed to that branch. Each connected branch can be its own environment, such as production or staging. Amplify can also set up an app's backend, including sign-in and data, from TypeScript code.",
+    "more": "https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html"
+  },
+  "svc-amazon-location-service": {
+    "q": "What is Amazon Location Service?",
+    "a": "Amazon Location Service adds maps and location features to an app. It can show maps, search for places, turn an address into a point on the map (geocoding), plan routes and keep track of where things are, such as equipment or staff. When it passes a search on to one of its map data providers, it strips out your account details first. Tracking data never leaves your AWS account.",
+    "more": "https://docs.aws.amazon.com/location/latest/developerguide/what-is.html"
+  },
+  "svc-amazon-simple-email-service": {
+    "q": "What is Amazon SES?",
+    "a": "SES (Simple Email Service) sends and receives email for an app, from your own addresses and domains. It handles messages such as order confirmations, special offers and newsletters. An app sends through the SES API, an AWS SDK or SMTP, and SES can report bounces and complaints back through Amazon SNS. Incoming mail can be stored in S3 or handed to a Lambda function, for example to turn each email into a support ticket.",
+    "more": "https://docs.aws.amazon.com/ses/latest/dg/Welcome.html"
+  },
+  "svc-aws-end-user-messaging": {
+    "q": "What is AWS End User Messaging?",
+    "a": "AWS End User Messaging sends an app's messages to its customers through channels such as text messages (SMS), WhatsApp, voice messages and push notifications. Apps use it for one-time passcodes at sign-in, order confirmations, delivery updates and appointment reminders. Customers can reply by text or WhatsApp, and their replies are passed on to your own app.",
+    "more": "https://docs.aws.amazon.com/end-user-messaging/latest/userguide/nx-overview.html"
+  },
+  "svc-amazon-connect": {
+    "q": "What is Amazon Connect Customer?",
+    "a": "Amazon Connect Customer runs a contact center: the phone lines and chat that customers use to reach a business, and the tools its support agents answer them with. Administrators set up the phone numbers, plus the queues and flows that decide which agent each customer reaches. Agents handle calls, chats and texts, and supervisors watch how the team is doing as it happens. It used to be called Amazon Connect, and AWS now uses that name for a wider set of AI products for different parts of a business.",
+    "more": "https://docs.aws.amazon.com/connect/latest/adminguide/what-is-amazon-connect.html"
+  },
+  "svc-amazon-bedrock": {
+    "q": "What is Amazon Bedrock?",
+    "a": "Bedrock lets an app use AI models, called foundation models, by calling an AWS API instead of running the models itself. The models come from Amazon and several other AI companies. A program sends a model a message, such as a question, and gets the model's reply back. You can also customize a model to make it better at a particular task.",
+    "more": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html"
+  },
+  "svc-amazon-sagemaker-ai": {
+    "q": "What is Amazon SageMaker AI?",
+    "a": "SageMaker AI is AWS's service for building, training and deploying your own machine learning (ML) models, without managing the servers underneath. Training can spread very large datasets across many machines, and a few steps in the console put a finished model into a hosted environment ready for production. It used to be called Amazon SageMaker, and AWS now uses that name for a wider platform for data, analytics and AI that includes it.",
+    "more": "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html"
+  },
+  "svc-amazon-rekognition": {
+    "q": "What is Amazon Rekognition?",
+    "a": "Rekognition looks at images and videos and tells an app what's in them, with no machine learning skills needed. Given a picture, or a video stored in S3, it can find objects and scenes, read text, flag explicit or violent content and compare faces. Comparing faces lets an app check that a new photo of a user matches one it already has, and Rekognition can also tell whether a live person is in front of the camera.",
+    "more": "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+  },
+  "svc-amazon-comprehend": {
+    "q": "What is Amazon Comprehend?",
+    "a": "Comprehend reads text and pulls out what it's about, using natural language processing (NLP). In a document or a review, it can find the names of people, places and things, and pick out the key phrases. It can also tell which language the text is in and whether its tone is positive, negative, neutral or mixed, and it can spot personal data such as phone numbers. An app could send it every customer comment, for example, to see how people feel about a product.",
+    "more": "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html"
+  },
+  "svc-amazon-textract": {
+    "q": "What is Amazon Textract?",
+    "a": "Textract pulls text and data out of images and PDFs of documents, handwriting included. Along with the words, it can keep a table's rows and cells together and pick out what was filled in on each field of a form. It also has API calls made for invoices and receipts, and for U.S. driver's licenses and passports. A common use is turning forms people send in into data an app can use.",
+    "more": "https://docs.aws.amazon.com/textract/latest/dg/what-is.html"
+  },
+  "svc-amazon-transcribe": {
+    "q": "What is Amazon Transcribe?",
+    "a": "Transcribe turns speech into text, using automatic speech recognition. It can work through a recording stored in S3, or transcribe a live audio stream as it happens. It can tell speakers apart and filter out personal information, and you can tune it to get the terms of your own field right. People use it on its own to get transcripts, or to add speech-to-text to their apps.",
+    "more": "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html"
+  },
+  "svc-amazon-polly": {
+    "q": "What is Amazon Polly?",
+    "a": "Polly turns text into speech that sounds like a person talking. An app sends it some text and picks one of its many voices and languages, then gets the spoken audio back, for use in something like a news reader or a game. You pay for the text it converts, and saving the audio to replay later costs nothing extra.",
+    "more": "https://docs.aws.amazon.com/polly/latest/dg/what-is.html"
+  },
+  "svc-amazon-lex": {
+    "q": "What is Amazon Lex?",
+    "a": "Lex is AWS's service for building chatbots that understand what people type or say. You give it a few example phrases for each thing a user might want, such as booking an appointment, and Lex works out which one a user is asking for and asks questions to fill in what's missing. A Lambda function can then do the actual work, and the bot can go on a website, in a mobile app or on a chat platform.",
+    "more": "https://docs.aws.amazon.com/lexv2/latest/dg/what-is.html"
+  },
+  "area-cloud": {
+    "q": "What is the AWS Cloud?",
+    "a": "The AWS Cloud box marks everything on the diagram that runs in AWS. Those parts run in AWS's data centers. The data centers are grouped into Availability Zones, and the zones into Regions in different parts of the world, so a Region box goes inside this one. Anything drawn outside it, such as a user's phone or a company's own data center, isn't part of AWS.",
+    "more": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/global-infrastructure.html"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "infra-planner",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A web app for making interactive walkthroughs of an AWS architecture.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "build:share": "tsc --noEmit -p tsconfig.json && vite build --outDir dist-share --mode share",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "e2e": "node tests/e2e/build-flow.mjs && node tests/e2e/artifact-sim.mjs && node tests/e2e/smoke.mjs && node tests/e2e/step-panel.mjs && node tests/e2e/crash.mjs && node tests/e2e/storage-full.mjs && node tests/e2e/hostile-file.mjs && node tests/e2e/map-list.mjs && node tests/e2e/download-menu.mjs",
+    "export": "tsx scripts/export.ts",
+    "icons": "python -I scripts/build_icons.py vendor/aws-icons.zip src/library/generated",
+    "basics": "node scripts/merge-basics.mjs",
+    "sample:starter": "tsx scripts/make-starter.ts samples/starter.json",
+    "check:public": "npm run build && node tests/e2e/public-build.mjs",
+    "serve": "node scripts/serve.mjs dist 4173"
+  },
+  "dependencies": {
+    "immer": "^10.1.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "esbuild": "^0.25.0",
+    "puppeteer-core": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.9.2",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.4"
+  }
+}

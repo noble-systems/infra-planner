@@ -1,0 +1,122 @@
+{
+  "svc-amazon-eventbridge": {
+    "q": "What is Amazon EventBridge?",
+    "a": "EventBridge passes events between the parts of a system. An event is a message saying something changed, such as an EC2 instance starting or a new order in your own app. Senders put events on an event bus, which delivers each one to whatever has signed up for it, so the sender doesn't need to know who's listening. EventBridge Scheduler can also start a task once or on a repeating schedule.",
+    "more": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+  },
+  "svc-aws-step-functions": {
+    "q": "What is AWS Step Functions?",
+    "a": "Step Functions runs workflows, which AWS also calls state machines. Their steps, called states, can call an AWS service such as Lambda, choose a path based on the data or run branches side by side. For example, a workflow can retry a call that failed, or wait for a manager to sign off on a request over a set limit.",
+    "more": "https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html"
+  },
+  "svc-amazon-mq": {
+    "q": "What is Amazon MQ?",
+    "a": "Amazon MQ runs a message broker for you, using Apache ActiveMQ Classic or RabbitMQ. A broker passes messages between programs, such as jobs a web app leaves on a queue for a worker to pick up. AWS sets the broker up and applies maintenance and version upgrades in your scheduled maintenance window, and apps that already use ActiveMQ or RabbitMQ can move over without rewriting their messaging code.",
+    "more": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/welcome.html"
+  },
+  "svc-aws-appsync": {
+    "q": "What is AWS AppSync?",
+    "a": "AppSync runs APIs that connect apps to data and events, with no servers for you to manage. A GraphQL API gives an app one endpoint that can read from one or more data sources, and an Events API lets apps publish and subscribe to channels over WebSockets. Both can push updates as they happen, so a chat screen can show a new message as soon as it's sent.",
+    "more": "https://docs.aws.amazon.com/appsync/latest/devguide/what-is-appsync.html"
+  },
+  "svc-amazon-cognito": {
+    "q": "What is Amazon Cognito?",
+    "a": "Cognito handles sign-up and sign-in for web and mobile apps. Its user pool holds the users, who can sign in with a password or through Google, Apple or a company's own sign-in system, and it gives the app JSON web tokens (JWTs) to check. A separate identity pool can trade those tokens for short-lived AWS credentials, so the app can call a service such as S3 for that user.",
+    "more": "https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html"
+  },
+  "svc-aws-shield": {
+    "q": "What is AWS Shield?",
+    "a": "Shield protects resources on AWS from DDoS (distributed denial of service) attacks, in which many compromised computers flood a target with traffic. That can keep real users out or crash the target; a TCP SYN flood, for example, can use up a load balancer's capacity to track connections. Shield Standard comes with AWS automatically, at no extra charge. For higher levels of protection, an account can subscribe to Shield Advanced.",
+    "more": "https://docs.aws.amazon.com/waf/latest/developerguide/ddos-overview.html"
+  },
+  "svc-amazon-guardduty": {
+    "q": "What is Amazon GuardDuty?",
+    "a": "GuardDuty watches an AWS account for signs of an attack. Once it's on, it reads the account's CloudTrail management events, VPC flow logs and DNS logs by itself and looks for suspicious activity, using machine learning and lists of known malicious IP addresses. If it spots something, such as stolen AWS credentials in use or an EC2 instance mining cryptocurrency, it reports a finding.",
+    "more": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+  },
+  "svc-aws-security-hub": {
+    "q": "What is AWS Security Hub?",
+    "a": "Security Hub is one place to see and sort the security problems in your AWS accounts. It gathers findings from GuardDuty, Inspector and Macie, plus the best-practice checks of Security Hub CSPM (cloud security posture management), and puts the critical ones first. A software flaw and a risky setting on the same resource, for example, can be joined into one exposure finding.",
+    "more": "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub-v2.html"
+  },
+  "svc-amazon-inspector": {
+    "q": "What is Amazon Inspector?",
+    "a": "Inspector scans EC2 instances (virtual servers), container images in ECR and Lambda functions for software with known vulnerabilities, and for network paths left open by mistake. It finds those resources by itself and scans again when something changes, such as a new package being installed or a newly published vulnerability that affects them. Each problem shows up as a finding with a severity score and a suggested fix.",
+    "more": "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html"
+  },
+  "svc-amazon-macie": {
+    "q": "What is Amazon Macie?",
+    "a": "Macie looks through S3 for sensitive data, such as personal information, financial details or credentials, using machine learning and pattern matching. It also keeps a list of your S3 buckets and watches their security and access settings. When it spots a problem, such as a bucket that has become publicly accessible or a file holding personal data, it creates a finding for someone to review.",
+    "more": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+  },
+  "svc-aws-network-firewall": {
+    "q": "What is AWS Network Firewall?",
+    "a": "Network Firewall filters traffic at the edge of a VPC, such as traffic through the internet gateway or a NAT gateway. A security group guards the resource it's attached to; Network Firewall sits in front of whole subnets, and route tables send traffic through its endpoints. Its rules can look inside packets, not just at addresses and ports, or stop apps from reaching domains on a list you keep.",
+    "more": "https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html"
+  },
+  "svc-aws-firewall-manager": {
+    "q": "What is AWS Firewall Manager?",
+    "a": "Firewall Manager puts the same firewall protections in place across many AWS accounts at once. You define a policy once, such as the same WAF rules on every CloudFront distribution, and it applies the policy to every account and resource in scope, including new ones as they're added. It works with the accounts in AWS Organizations and covers WAF, Shield Advanced, security groups and Network Firewall, among others.",
+    "more": "https://docs.aws.amazon.com/waf/latest/developerguide/fms-chapter.html"
+  },
+  "svc-aws-iam-identity-center": {
+    "q": "What is AWS IAM Identity Center?",
+    "a": "IAM Identity Center, which used to be called AWS Single Sign-On, is where a company's staff sign in to AWS. Users can come from its existing identity provider or be created in Identity Center. After signing in, each person sees the AWS access portal, which lists the AWS accounts and apps they've been given. Permission sets, such as one for admins, can set what each person may do in an account.",
+    "more": "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html"
+  },
+  "svc-aws-private-certificate-authority": {
+    "q": "What is AWS Private Certificate Authority?",
+    "a": "A certificate authority (CA) issues certificates that prove who a server or user is. AWS Private CA runs CAs of your own, with no CA server for you to maintain. Their certificates are for use inside your organization, such as for TLS between internal services, and only systems set up to trust your CA accept them. Through ACM, they can also go on a load balancer.",
+    "more": "https://docs.aws.amazon.com/privateca/latest/userguide/PcaWelcome.html"
+  },
+  "svc-aws-directory-service": {
+    "q": "What is AWS Directory Service?",
+    "a": "Directory Service lets AWS services use Microsoft Active Directory (AD). A directory holds a company's users, groups and devices, and admins use it to control access. AWS Managed Microsoft AD is a real AD that AWS runs and backs up, while AD Connector passes sign-ins through to an AD in your own data center. Either way, Windows servers on EC2 can join the domain.",
+    "more": "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html"
+  },
+  "svc-aws-cloudformation": {
+    "q": "What is AWS CloudFormation?",
+    "a": "CloudFormation builds AWS resources from a template, a text file that lists what you want, such as a load balancer and a database, with their settings. It creates them in the right order and manages them together as one stack, and deleting the stack deletes them too. Because templates are text, they can be kept in version control, and one template can build matching copies in other Regions.",
+    "more": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html"
+  },
+  "svc-aws-systems-manager": {
+    "q": "What is AWS Systems Manager?",
+    "a": "Systems Manager looks after servers, which it calls nodes, whether they're EC2 instances, machines in your own data center or servers in another cloud. Each one runs the SSM Agent, which talks to Systems Manager (SSM comes from the service's old name). You can then patch many servers at once, run a command on a group of them, or connect to one without SSH or an open inbound port.",
+    "more": "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+  },
+  "svc-aws-config": {
+    "q": "What is AWS Config?",
+    "a": "AWS Config keeps a history of how your AWS resources are set up. It saves the settings of each resource it records and how they change, so you can look back at which ports a security group had open on a given day. Config rules check those settings against what you expect, such as \"no security group allows SSH from anywhere\", and flag any resource that breaks one.",
+    "more": "https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html"
+  },
+  "svc-aws-organizations": {
+    "q": "What is AWS Organizations?",
+    "a": "AWS Organizations groups many AWS accounts into one organization. You can create accounts from it, sort them into organizational units (OUs), such as one for production and one for development, and pay for all of them on one bill. Policies can be applied to an OU or a single account: a service control policy (SCP), for example, can limit which AWS services and Regions its accounts may use.",
+    "more": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html"
+  },
+  "svc-aws-control-tower": {
+    "q": "What is AWS Control Tower?",
+    "a": "Control Tower sets up a group of AWS accounts the way AWS recommends, configuring Organizations, IAM Identity Center and other services for you. The setup it builds is called a landing zone. Controls, sometimes called guardrails, then help keep the accounts in line, for example making sure security logs get created and aren't changed. New accounts can be made with Account Factory, a template that gives each one pre-approved settings.",
+    "more": "https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html"
+  },
+  "svc-aws-x-ray": {
+    "q": "What is AWS X-Ray?",
+    "a": "X-Ray follows a request through an app and records what happened along the way, including calls to databases, other services and web APIs. That record is called a trace. From many traces, X-Ray draws a trace map of how the services connect, which helps find where requests slow down. Apps send trace data through an SDK or agent, and some AWS services, such as Lambda, can send it themselves.",
+    "more": "https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html"
+  },
+  "svc-amazon-managed-grafana": {
+    "q": "What is Amazon Managed Grafana?",
+    "a": "Managed Grafana runs Grafana, a widely used dashboard tool, so you don't have to run its servers. Each Grafana server AWS runs for you is called a workspace. Its dashboards can show metrics, logs and traces from several sources side by side, such as CloudWatch, X-Ray and Amazon Managed Service for Prometheus. People sign in through IAM Identity Center or a sign-in system that supports SAML 2.0.",
+    "more": "https://docs.aws.amazon.com/grafana/latest/userguide/what-is-Amazon-Managed-Service-Grafana.html"
+  },
+  "svc-amazon-managed-service-for-prometheus": {
+    "q": "What is Amazon Managed Service for Prometheus?",
+    "a": "Prometheus is an open-source monitoring tool, and Amazon Managed Service for Prometheus stores and queries metrics the same way, with no servers for you to run. It's built for container metrics, such as those from a Kubernetes cluster on EKS, and you query them with PromQL, Prometheus's query language. AWS scales it with the load and copies the data to three Availability Zones.",
+    "more": "https://docs.aws.amazon.com/prometheus/latest/userguide/what-is-Amazon-Managed-Service-Prometheus.html"
+  },
+  "area-datacenter": {
+    "q": "What is a corporate data center?",
+    "a": "A corporate data center holds a company's own servers and network, outside AWS. On an AWS diagram it marks the parts of a system the company runs itself, sometimes because data must stay on premises for reasons of size, cost or timing. It can connect to a VPC through a Site-to-Site VPN, an encrypted connection, or through Direct Connect, a fiber-optic link that skips internet service providers.",
+    "more": "https://aws.amazon.com/hybrid/"
+  }
+}

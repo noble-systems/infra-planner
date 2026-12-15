@@ -1,0 +1,5136 @@
+[
+ {
+  "key": "grp-aws-account",
+  "name": "AWS Account",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-aws-cloud-logo",
+  "name": "AWS Cloud logo",
+  "kind": "group",
+  "category": "Groups",
+  "dark": "grp-aws-cloud-logo-dark"
+ },
+ {
+  "key": "grp-aws-cloud",
+  "name": "AWS Cloud",
+  "kind": "group",
+  "category": "Groups",
+  "dark": "grp-aws-cloud-dark"
+ },
+ {
+  "key": "grp-aws-iot-greengrass-deployment",
+  "name": "AWS IoT Greengrass Deployment",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-auto-scaling-group",
+  "name": "Auto Scaling group",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-corporate-data-center",
+  "name": "Corporate data center",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-ec2-instance-contents",
+  "name": "EC2 instance contents",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-private-subnet",
+  "name": "Private subnet",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-public-subnet",
+  "name": "Public subnet",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-region",
+  "name": "Region",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-server-contents",
+  "name": "Server contents",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-spot-fleet",
+  "name": "Spot Fleet",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "grp-virtual-private-cloud-vpc",
+  "name": "Virtual private cloud VPC",
+  "kind": "group",
+  "category": "Groups"
+ },
+ {
+  "key": "svc-aws-clean-rooms",
+  "name": "AWS Clean Rooms",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-aws-data-exchange",
+  "name": "AWS Data Exchange",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-aws-entity-resolution",
+  "name": "AWS Entity Resolution",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-aws-glue-databrew",
+  "name": "AWS Glue DataBrew",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-aws-glue",
+  "name": "AWS Glue",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-aws-lake-formation",
+  "name": "AWS Lake Formation",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-athena",
+  "name": "Amazon Athena",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-cloudsearch",
+  "name": "Amazon CloudSearch",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-data-firehose",
+  "name": "Amazon Data Firehose",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-datazone",
+  "name": "Amazon DataZone",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-emr",
+  "name": "Amazon EMR",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-finspace",
+  "name": "Amazon FinSpace",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-kinesis-data-streams",
+  "name": "Amazon Kinesis Data Streams",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-kinesis-video-streams",
+  "name": "Amazon Kinesis Video Streams",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-kinesis",
+  "name": "Amazon Kinesis",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-managed-service-for-apache-flink",
+  "name": "Amazon Managed Service for Apache Flink",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-managed-streaming-for-apache-kafka",
+  "name": "Amazon Managed Streaming for Apache Kafka",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-opensearch-service",
+  "name": "Amazon OpenSearch Service",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-redshift",
+  "name": "Amazon Redshift",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-amazon-sagemaker",
+  "name": "Amazon SageMaker",
+  "kind": "service",
+  "category": "Analytics"
+ },
+ {
+  "key": "svc-aws-appsync",
+  "name": "AWS AppSync",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-aws-b2b-data-interchange",
+  "name": "AWS B2B Data Interchange",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-aws-express-workflows",
+  "name": "AWS Express Workflows",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-aws-step-functions",
+  "name": "AWS Step Functions",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-amazon-appflow",
+  "name": "Amazon AppFlow",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-amazon-eventbridge",
+  "name": "Amazon EventBridge",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-amazon-mq",
+  "name": "Amazon MQ",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-amazon-managed-workflows-for-apache-airflow",
+  "name": "Amazon Managed Workflows for Apache Airflow",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-amazon-simple-notification-service",
+  "name": "Amazon Simple Notification Service",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-amazon-simple-queue-service",
+  "name": "Amazon Simple Queue Service",
+  "kind": "service",
+  "category": "Application integration"
+ },
+ {
+  "key": "svc-aws-app-studio",
+  "name": "AWS App Studio",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-deep-learning-amis",
+  "name": "AWS Deep Learning AMIs",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-deep-learning-containers",
+  "name": "AWS Deep Learning Containers",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-deepracer",
+  "name": "AWS DeepRacer",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-elemental-inference",
+  "name": "AWS Elemental Inference",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-healthimaging",
+  "name": "AWS HealthImaging",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-healthlake",
+  "name": "AWS HealthLake",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-healthomics",
+  "name": "AWS HealthOmics",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-healthscribe",
+  "name": "AWS HealthScribe",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-neuron",
+  "name": "AWS Neuron",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-aws-panorama",
+  "name": "AWS Panorama",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-augmented-ai-a2i",
+  "name": "Amazon Augmented AI A2I",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-bedrock-agentcore",
+  "name": "Amazon Bedrock AgentCore",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-bedrock",
+  "name": "Amazon Bedrock",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-codeguru",
+  "name": "Amazon CodeGuru",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-codewhisperer",
+  "name": "Amazon CodeWhisperer",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-comprehend-medical",
+  "name": "Amazon Comprehend Medical",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-comprehend",
+  "name": "Amazon Comprehend",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-devops-guru",
+  "name": "Amazon DevOps Guru",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-elastic-inference",
+  "name": "Amazon Elastic Inference",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-forecast",
+  "name": "Amazon Forecast",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-fraud-detector",
+  "name": "Amazon Fraud Detector",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-kendra",
+  "name": "Amazon Kendra",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-lex",
+  "name": "Amazon Lex",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-lookout-for-equipment",
+  "name": "Amazon Lookout for Equipment",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-lookout-for-vision",
+  "name": "Amazon Lookout for Vision",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-monitron",
+  "name": "Amazon Monitron",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-nova",
+  "name": "Amazon Nova",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-personalize",
+  "name": "Amazon Personalize",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-polly",
+  "name": "Amazon Polly",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-q",
+  "name": "Amazon Q",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-rekognition",
+  "name": "Amazon Rekognition",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-sagemaker-ai",
+  "name": "Amazon SageMaker AI",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-sagemaker-ground-truth",
+  "name": "Amazon SageMaker Ground Truth",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-sagemaker-studio-lab",
+  "name": "Amazon SageMaker Studio Lab",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-textract",
+  "name": "Amazon Textract",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-transcribe",
+  "name": "Amazon Transcribe",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-translate",
+  "name": "Amazon Translate",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-apache-mxnet-on-aws",
+  "name": "Apache MXNet on AWS",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-pytorch-on-aws",
+  "name": "PyTorch on AWS",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-tensorflow-on-aws",
+  "name": "TensorFlow on AWS",
+  "kind": "service",
+  "category": "AI and machine learning"
+ },
+ {
+  "key": "svc-amazon-managed-blockchain",
+  "name": "Amazon Managed Blockchain",
+  "kind": "service",
+  "category": "Blockchain"
+ },
+ {
+  "key": "svc-aws-appfabric",
+  "name": "AWS AppFabric",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-aws-end-user-messaging",
+  "name": "AWS End-User Messaging",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-aws-supply-chain",
+  "name": "AWS Supply Chain",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-aws-wickr",
+  "name": "AWS Wickr",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-chime-sdk",
+  "name": "Amazon Chime SDK",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-chime",
+  "name": "Amazon Chime",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-connect",
+  "name": "Amazon Connect",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-pinpoint-apis",
+  "name": "Amazon Pinpoint APIs",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-pinpoint",
+  "name": "Amazon Pinpoint",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-quick",
+  "name": "Amazon Quick",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-simple-email-service",
+  "name": "Amazon Simple Email Service",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-workdocs-sdk",
+  "name": "Amazon WorkDocs SDK",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-workdocs",
+  "name": "Amazon WorkDocs",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-amazon-workmail",
+  "name": "Amazon WorkMail",
+  "kind": "service",
+  "category": "Business applications"
+ },
+ {
+  "key": "svc-aws-billing-conductor",
+  "name": "AWS Billing Conductor",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-aws-budgets",
+  "name": "AWS Budgets",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-aws-cost-explorer",
+  "name": "AWS Cost Explorer",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-aws-cost-and-usage-report",
+  "name": "AWS Cost and Usage Report",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-aws-finops-agent",
+  "name": "AWS FinOps Agent",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-reserved-instance-reporting",
+  "name": "Reserved Instance Reporting",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-savings-plans",
+  "name": "Savings Plans",
+  "kind": "service",
+  "category": "Cloud financial management"
+ },
+ {
+  "key": "svc-aws-app-runner",
+  "name": "AWS App Runner",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-batch",
+  "name": "AWS Batch",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-compute-optimizer",
+  "name": "AWS Compute Optimizer",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-elastic-beanstalk",
+  "name": "AWS Elastic Beanstalk",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-lambda",
+  "name": "AWS Lambda",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-local-zones",
+  "name": "AWS Local Zones",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-nitro-enclaves",
+  "name": "AWS Nitro Enclaves",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-outposts-family",
+  "name": "AWS Outposts family",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-outposts-rack",
+  "name": "AWS Outposts rack",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-outposts-servers",
+  "name": "AWS Outposts servers",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-parallel-cluster",
+  "name": "AWS Parallel Cluster",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-parallel-computing-service",
+  "name": "AWS Parallel Computing Service",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-serverless-application-repository",
+  "name": "AWS Serverless Application Repository",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-simspace-weaver",
+  "name": "AWS SimSpace Weaver",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-wavelength",
+  "name": "AWS Wavelength",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-dcv",
+  "name": "Amazon DCV",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-ec2-auto-scaling",
+  "name": "Amazon EC2 Auto Scaling",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-ec2-image-builder",
+  "name": "Amazon EC2 Image Builder",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-ec2",
+  "name": "Amazon EC2",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-elastic-vmware-service",
+  "name": "Amazon Elastic VMware Service",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-lightsail-for-research",
+  "name": "Amazon Lightsail for Research",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-amazon-lightsail",
+  "name": "Amazon Lightsail",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-bottlerocket",
+  "name": "Bottlerocket",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-elastic-fabric-adapter",
+  "name": "Elastic Fabric Adapter",
+  "kind": "service",
+  "category": "Compute"
+ },
+ {
+  "key": "svc-aws-fargate",
+  "name": "AWS Fargate",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-amazon-ecs-anywhere",
+  "name": "Amazon ECS Anywhere",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-amazon-eks-anywhere",
+  "name": "Amazon EKS Anywhere",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-amazon-eks-distro",
+  "name": "Amazon EKS Distro",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-amazon-elastic-container-registry",
+  "name": "Amazon Elastic Container Registry",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-amazon-elastic-container-service",
+  "name": "Amazon Elastic Container Service",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-amazon-elastic-kubernetes-service",
+  "name": "Amazon Elastic Kubernetes Service",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-red-hat-openshift-service-on-aws",
+  "name": "Red Hat OpenShift Service on AWS",
+  "kind": "service",
+  "category": "Containers"
+ },
+ {
+  "key": "svc-aws-activate",
+  "name": "AWS Activate",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-iq",
+  "name": "AWS IQ",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-managed-services",
+  "name": "AWS Managed Services",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-professional-services",
+  "name": "AWS Professional Services",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-support",
+  "name": "AWS Support",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-training-certification",
+  "name": "AWS Training Certification",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-re-post-private",
+  "name": "AWS re:Post Private",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-re-post",
+  "name": "AWS re:Post",
+  "kind": "service",
+  "category": "Customer enablement"
+ },
+ {
+  "key": "svc-aws-database-migration-service",
+  "name": "AWS Database Migration Service",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-aurora",
+  "name": "Amazon Aurora",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-documentdb",
+  "name": "Amazon DocumentDB",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-dynamodb",
+  "name": "Amazon DynamoDB",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-elasticache",
+  "name": "Amazon ElastiCache",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-keyspaces",
+  "name": "Amazon Keyspaces",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-memorydb",
+  "name": "Amazon MemoryDB",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-neptune",
+  "name": "Amazon Neptune",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-rds",
+  "name": "Amazon RDS",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-amazon-timestream",
+  "name": "Amazon Timestream",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-oracle-database-at-aws",
+  "name": "Oracle Database at AWS",
+  "kind": "service",
+  "category": "Databases"
+ },
+ {
+  "key": "svc-aws-cloud-control-api",
+  "name": "AWS Cloud Control API",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-cloud-development-kit",
+  "name": "AWS Cloud Development Kit",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-cloud9",
+  "name": "AWS Cloud9",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-cloudshell",
+  "name": "AWS CloudShell",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-codeartifact",
+  "name": "AWS CodeArtifact",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-codebuild",
+  "name": "AWS CodeBuild",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-codecommit",
+  "name": "AWS CodeCommit",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-codedeploy",
+  "name": "AWS CodeDeploy",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-codepipeline",
+  "name": "AWS CodePipeline",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-command-line-interface",
+  "name": "AWS Command Line Interface",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-fault-injection-service",
+  "name": "AWS Fault Injection Service",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-infrastructure-composer",
+  "name": "AWS Infrastructure Composer",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-tools-and-sdks",
+  "name": "AWS Tools and SDKs",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-aws-x-ray",
+  "name": "AWS X-Ray",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-amazon-codecatalyst",
+  "name": "Amazon CodeCatalyst",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-amazon-corretto",
+  "name": "Amazon Corretto",
+  "kind": "service",
+  "category": "Developer tools"
+ },
+ {
+  "key": "svc-amazon-workspaces",
+  "name": "Amazon WorkSpaces",
+  "kind": "service",
+  "category": "End user computing"
+ },
+ {
+  "key": "svc-aws-amplify",
+  "name": "AWS Amplify",
+  "kind": "service",
+  "category": "Front-end web and mobile"
+ },
+ {
+  "key": "svc-aws-device-farm",
+  "name": "AWS Device Farm",
+  "kind": "service",
+  "category": "Front-end web and mobile"
+ },
+ {
+  "key": "svc-amazon-location-service",
+  "name": "Amazon Location Service",
+  "kind": "service",
+  "category": "Front-end web and mobile"
+ },
+ {
+  "key": "svc-amazon-gamelift-servers",
+  "name": "Amazon GameLift Servers",
+  "kind": "service",
+  "category": "Games"
+ },
+ {
+  "key": "svc-amazon-gamelift-streams",
+  "name": "Amazon GameLift Streams",
+  "kind": "service",
+  "category": "Games"
+ },
+ {
+  "key": "svc-open-3d-engine",
+  "name": "Open 3D Engine",
+  "kind": "service",
+  "category": "Games"
+ },
+ {
+  "key": "svc-aws-marketplace",
+  "name": "AWS Marketplace",
+  "kind": "service",
+  "category": "General",
+  "dark": "svc-aws-marketplace-dark"
+ },
+ {
+  "key": "svc-aws-iot-core",
+  "name": "AWS IoT Core",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-device-defender",
+  "name": "AWS IoT Device Defender",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-device-management",
+  "name": "AWS IoT Device Management",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-events",
+  "name": "AWS IoT Events",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-expresslink",
+  "name": "AWS IoT ExpressLink",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-fleetwise",
+  "name": "AWS IoT FleetWise",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-greengrass",
+  "name": "AWS IoT Greengrass",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-sitewise",
+  "name": "AWS IoT SiteWise",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-iot-twinmaker",
+  "name": "AWS IoT TwinMaker",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-freertos",
+  "name": "FreeRTOS",
+  "kind": "service",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "svc-aws-appconfig",
+  "name": "AWS AppConfig",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-application-auto-scaling",
+  "name": "AWS Application Auto Scaling",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-auto-scaling",
+  "name": "AWS Auto Scaling",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-backint-agent",
+  "name": "AWS Backint Agent",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-chatbot",
+  "name": "AWS Chatbot",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-cloudformation",
+  "name": "AWS CloudFormation",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-cloudtrail",
+  "name": "AWS CloudTrail",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-config",
+  "name": "AWS Config",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-console-mobile-application",
+  "name": "AWS Console Mobile Application",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-control-tower",
+  "name": "AWS Control Tower",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-devops-agent",
+  "name": "AWS DevOps Agent",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-distro-for-opentelemetry",
+  "name": "AWS Distro for OpenTelemetry",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-health-dashboard",
+  "name": "AWS Health Dashboard",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-launch-wizard",
+  "name": "AWS Launch Wizard",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-license-manager",
+  "name": "AWS License Manager",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-management-console",
+  "name": "AWS Management Console",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-organizations",
+  "name": "AWS Organizations",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-partner-central",
+  "name": "AWS Partner Central",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-proton",
+  "name": "AWS Proton",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-resilience-hub",
+  "name": "AWS Resilience Hub",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-resource-explorer",
+  "name": "AWS Resource Explorer",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-service-catalog",
+  "name": "AWS Service Catalog",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-service-management-connector",
+  "name": "AWS Service Management Connector",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-sustainability",
+  "name": "AWS Sustainability",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-systems-manager",
+  "name": "AWS Systems Manager",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-telco-network-builder",
+  "name": "AWS Telco Network Builder",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-trusted-advisor",
+  "name": "AWS Trusted Advisor",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-user-notifications",
+  "name": "AWS User Notifications",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-well-architected-tool",
+  "name": "AWS Well-Architected Tool",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-amazon-cloudwatch",
+  "name": "Amazon CloudWatch",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-amazon-managed-grafana",
+  "name": "Amazon Managed Grafana",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-amazon-managed-service-for-prometheus",
+  "name": "Amazon Managed Service for Prometheus",
+  "kind": "service",
+  "category": "Management and governance"
+ },
+ {
+  "key": "svc-aws-deadline-cloud",
+  "name": "AWS Deadline Cloud",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-appliances-software",
+  "name": "AWS Elemental Appliances & Software",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-conductor",
+  "name": "AWS Elemental Conductor",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-delta",
+  "name": "AWS Elemental Delta",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-link",
+  "name": "AWS Elemental Link",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-live",
+  "name": "AWS Elemental Live",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-mediaconnect",
+  "name": "AWS Elemental MediaConnect",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-mediaconvert",
+  "name": "AWS Elemental MediaConvert",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-medialive",
+  "name": "AWS Elemental MediaLive",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-mediapackage",
+  "name": "AWS Elemental MediaPackage",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-mediastore",
+  "name": "AWS Elemental MediaStore",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-mediatailor",
+  "name": "AWS Elemental MediaTailor",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-elemental-server",
+  "name": "AWS Elemental Server",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-thinkbox-deadline",
+  "name": "AWS Thinkbox Deadline",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-thinkbox-frost",
+  "name": "AWS Thinkbox Frost",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-thinkbox-krakatoa",
+  "name": "AWS Thinkbox Krakatoa",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-thinkbox-stoke",
+  "name": "AWS Thinkbox Stoke",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-thinkbox-xmesh",
+  "name": "AWS Thinkbox XMesh",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-amazon-interactive-video-service",
+  "name": "Amazon Interactive Video Service",
+  "kind": "service",
+  "category": "Media services"
+ },
+ {
+  "key": "svc-aws-application-discovery-service",
+  "name": "AWS Application Discovery Service",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-application-migration-service",
+  "name": "AWS Application Migration Service",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-data-transfer-terminal",
+  "name": "AWS Data Transfer Terminal",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-datasync",
+  "name": "AWS DataSync",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-mainframe-modernization",
+  "name": "AWS Mainframe Modernization",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-migration-evaluator",
+  "name": "AWS Migration Evaluator",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-transfer-family",
+  "name": "AWS Transfer Family",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-transform",
+  "name": "AWS Transform",
+  "kind": "service",
+  "category": "Migration and modernization"
+ },
+ {
+  "key": "svc-aws-app-mesh",
+  "name": "AWS App Mesh",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-client-vpn",
+  "name": "AWS Client VPN",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-cloud-map",
+  "name": "AWS Cloud Map",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-cloud-wan",
+  "name": "AWS Cloud WAN",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-direct-connect",
+  "name": "AWS Direct Connect",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-global-accelerator",
+  "name": "AWS Global Accelerator",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-interconnect",
+  "name": "AWS Interconnect",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-privatelink",
+  "name": "AWS PrivateLink",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-rtb-fabric",
+  "name": "AWS RTB Fabric",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-site-to-site-vpn",
+  "name": "AWS Site-to-Site VPN",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-transit-gateway",
+  "name": "AWS Transit Gateway",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-aws-verified-access",
+  "name": "AWS Verified Access",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-api-gateway",
+  "name": "Amazon API Gateway",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-application-recovery-controller",
+  "name": "Amazon Application Recovery Controller",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-cloudfront",
+  "name": "Amazon CloudFront",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-route-53",
+  "name": "Amazon Route 53",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-vpc-lattice",
+  "name": "Amazon VPC Lattice",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-virtual-private-cloud",
+  "name": "Amazon Virtual Private Cloud",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-elastic-load-balancing",
+  "name": "Elastic Load Balancing",
+  "kind": "service",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "svc-amazon-braket",
+  "name": "Amazon Braket",
+  "kind": "service",
+  "category": "Quantum technologies"
+ },
+ {
+  "key": "svc-aws-ground-station",
+  "name": "AWS Ground Station",
+  "kind": "service",
+  "category": "Satellite"
+ },
+ {
+  "key": "svc-aws-artifact",
+  "name": "AWS Artifact",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-audit-manager",
+  "name": "AWS Audit Manager",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-certificate-manager",
+  "name": "AWS Certificate Manager",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-cloudhsm",
+  "name": "AWS CloudHSM",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-directory-service",
+  "name": "AWS Directory Service",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-firewall-manager",
+  "name": "AWS Firewall Manager",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-iam-identity-center",
+  "name": "AWS IAM Identity Center",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-identity-and-access-management",
+  "name": "AWS Identity and Access Management",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-key-management-service",
+  "name": "AWS Key Management Service",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-network-firewall",
+  "name": "AWS Network Firewall",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-payment-cryptography",
+  "name": "AWS Payment Cryptography",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-private-certificate-authority",
+  "name": "AWS Private Certificate Authority",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-resource-access-manager",
+  "name": "AWS Resource Access Manager",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-secrets-manager",
+  "name": "AWS Secrets Manager",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-security-agent",
+  "name": "AWS Security Agent",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-security-hub",
+  "name": "AWS Security Hub",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-security-incident-response",
+  "name": "AWS Security Incident Response",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-shield",
+  "name": "AWS Shield",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-signer",
+  "name": "AWS Signer",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-waf",
+  "name": "AWS WAF",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-cloud-directory",
+  "name": "Amazon Cloud Directory",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-cognito",
+  "name": "Amazon Cognito",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-detective",
+  "name": "Amazon Detective",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-guardduty",
+  "name": "Amazon GuardDuty",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-inspector",
+  "name": "Amazon Inspector",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-macie",
+  "name": "Amazon Macie",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-security-lake",
+  "name": "Amazon Security Lake",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-amazon-verified-permissions",
+  "name": "Amazon Verified Permissions",
+  "kind": "service",
+  "category": "Security, identity and compliance"
+ },
+ {
+  "key": "svc-aws-backup",
+  "name": "AWS Backup",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-aws-elastic-disaster-recovery",
+  "name": "AWS Elastic Disaster Recovery",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-aws-snowball-edge",
+  "name": "AWS Snowball Edge",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-aws-snowball",
+  "name": "AWS Snowball",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-aws-storage-gateway",
+  "name": "AWS Storage Gateway",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-efs",
+  "name": "Amazon EFS",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-elastic-block-store",
+  "name": "Amazon Elastic Block Store",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-fsx-for-lustre",
+  "name": "Amazon FSx for Lustre",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-fsx-for-netapp-ontap",
+  "name": "Amazon FSx for NetApp ONTAP",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-fsx-for-openzfs",
+  "name": "Amazon FSx for OpenZFS",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-fsx-for-wfs",
+  "name": "Amazon FSx for WFS",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-fsx",
+  "name": "Amazon FSx",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-file-cache",
+  "name": "Amazon File Cache",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-s3-on-outposts",
+  "name": "Amazon S3 on Outposts",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-simple-storage-service-glacier",
+  "name": "Amazon Simple Storage Service Glacier",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "svc-amazon-simple-storage-service",
+  "name": "Amazon Simple Storage Service",
+  "kind": "service",
+  "category": "Storage"
+ },
+ {
+  "key": "res-aws-data-exchange-for-apis",
+  "name": "AWS Data Exchange for APIs",
+  "kind": "resource",
+  "category": "Analytics"
+ },
+ {
+  "key": "res-aws-glue-aws-glue-for-ray",
+  "name": "AWS Glue for Ray",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "AWS Glue"
+ },
+ {
+  "key": "res-aws-glue-crawler",
+  "name": "Crawler",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "AWS Glue"
+ },
+ {
+  "key": "res-aws-glue-data-catalog",
+  "name": "Data Catalog",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "AWS Glue"
+ },
+ {
+  "key": "res-aws-glue-data-quality",
+  "name": "Data Quality",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "AWS Glue"
+ },
+ {
+  "key": "res-aws-lake-formation-data-lake",
+  "name": "Data Lake",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "AWS Lake Formation"
+ },
+ {
+  "key": "res-amazon-athena-data-source-connectors",
+  "name": "Data Source Connectors",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Athena"
+ },
+ {
+  "key": "res-amazon-cloudsearch-search-documents",
+  "name": "Search Documents",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon CloudSearch"
+ },
+ {
+  "key": "res-amazon-datazone-business-data-catalog",
+  "name": "Business Data Catalog",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon DataZone"
+ },
+ {
+  "key": "res-amazon-datazone-data-portal",
+  "name": "Data Portal",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon DataZone"
+ },
+ {
+  "key": "res-amazon-datazone-data-projects",
+  "name": "Data Projects",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon DataZone"
+ },
+ {
+  "key": "res-amazon-emr-cluster",
+  "name": "Cluster",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon EMR"
+ },
+ {
+  "key": "res-amazon-emr-emr-engine",
+  "name": "EMR Engine",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon EMR"
+ },
+ {
+  "key": "res-amazon-emr-hdfs-cluster",
+  "name": "HDFS Cluster",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon EMR"
+ },
+ {
+  "key": "res-amazon-msk-amazon-msk-connect",
+  "name": "Amazon MSK Connect",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon MSK"
+ },
+ {
+  "key": "res-amazon-opensearch-service-cluster-administrator-node",
+  "name": "Cluster Administrator Node",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-data-node",
+  "name": "Data Node",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-index",
+  "name": "Index",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-observability",
+  "name": "Observability",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-opensearch-dashboards",
+  "name": "OpenSearch Dashboards",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-opensearch-ingestion",
+  "name": "OpenSearch Ingestion",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-traces",
+  "name": "Traces",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-opensearch-service-ultrawarm-node",
+  "name": "UltraWarm Node",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon OpenSearch Service"
+ },
+ {
+  "key": "res-amazon-redshift-auto-copy",
+  "name": "Auto copy",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-data-sharing-governance",
+  "name": "Data Sharing Governance",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-dense-compute-node",
+  "name": "Dense Compute Node",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-dense-storage-node",
+  "name": "Dense Storage Node",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-ml",
+  "name": "ML",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-query-editor-v2-0",
+  "name": "Query Editor v2.0",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-ra3",
+  "name": "RA3",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-redshift-streaming-ingestion",
+  "name": "Streaming Ingestion",
+  "kind": "resource",
+  "category": "Analytics",
+  "service": "Amazon Redshift"
+ },
+ {
+  "key": "res-amazon-eventbridge-event",
+  "name": "Amazon EventBridge Event",
+  "kind": "resource",
+  "category": "Application integration"
+ },
+ {
+  "key": "res-amazon-eventbridge-custom-event-bus",
+  "name": "Custom Event Bus",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-default-event-bus",
+  "name": "Default Event Bus",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-pipes",
+  "name": "Pipes",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-rule",
+  "name": "Rule",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-saas-partner-event",
+  "name": "Saas Partner Event",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-scheduler",
+  "name": "Scheduler",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-schema-registry",
+  "name": "Schema Registry",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-eventbridge-schema",
+  "name": "Schema",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon EventBridge"
+ },
+ {
+  "key": "res-amazon-mq-broker",
+  "name": "Broker",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon MQ"
+ },
+ {
+  "key": "res-amazon-simple-notification-service-email-notification",
+  "name": "Email Notification",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon Simple Notification Service"
+ },
+ {
+  "key": "res-amazon-simple-notification-service-http-notification",
+  "name": "HTTP Notification",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon Simple Notification Service"
+ },
+ {
+  "key": "res-amazon-simple-notification-service-topic",
+  "name": "Topic",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon Simple Notification Service"
+ },
+ {
+  "key": "res-amazon-simple-queue-service-message",
+  "name": "Message",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon Simple Queue Service"
+ },
+ {
+  "key": "res-amazon-simple-queue-service-queue",
+  "name": "Queue",
+  "kind": "resource",
+  "category": "Application integration",
+  "service": "Amazon Simple Queue Service"
+ },
+ {
+  "key": "res-amazon-devops-guru-insights",
+  "name": "Insights",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon DevOps Guru"
+ },
+ {
+  "key": "res-amazon-rekognition-image",
+  "name": "Image",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon Rekognition"
+ },
+ {
+  "key": "res-amazon-rekognition-video",
+  "name": "Video",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon Rekognition"
+ },
+ {
+  "key": "res-amazon-sagemaker-ai-canvas",
+  "name": "Canvas",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon SageMaker AI"
+ },
+ {
+  "key": "res-amazon-sagemaker-ai-geospatial-ml",
+  "name": "Geospatial ML",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon SageMaker AI"
+ },
+ {
+  "key": "res-amazon-sagemaker-ai-model",
+  "name": "Model",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon SageMaker AI"
+ },
+ {
+  "key": "res-amazon-sagemaker-ai-notebook",
+  "name": "Notebook",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon SageMaker AI"
+ },
+ {
+  "key": "res-amazon-sagemaker-ai-shadow-testing",
+  "name": "Shadow Testing",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon SageMaker AI"
+ },
+ {
+  "key": "res-amazon-sagemaker-ai-train",
+  "name": "Train",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon SageMaker AI"
+ },
+ {
+  "key": "res-amazon-textract-analyze-lending",
+  "name": "Analyze Lending",
+  "kind": "resource",
+  "category": "AI and machine learning",
+  "service": "Amazon Textract"
+ },
+ {
+  "key": "res-amazon-managed-blockchain-blockchain",
+  "name": "Blockchain",
+  "kind": "resource",
+  "category": "Blockchain",
+  "service": "Amazon Managed Blockchain"
+ },
+ {
+  "key": "res-amazon-pinpoint-journey",
+  "name": "Journey",
+  "kind": "resource",
+  "category": "Business applications",
+  "service": "Amazon Pinpoint"
+ },
+ {
+  "key": "res-amazon-simple-email-service-email",
+  "name": "Email",
+  "kind": "resource",
+  "category": "Business applications",
+  "service": "Amazon Simple Email Service"
+ },
+ {
+  "key": "res-aws-elastic-beanstalk-application",
+  "name": "Application",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "AWS Elastic Beanstalk"
+ },
+ {
+  "key": "res-aws-elastic-beanstalk-deployment",
+  "name": "Deployment",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "AWS Elastic Beanstalk"
+ },
+ {
+  "key": "res-aws-lambda-lambda-function",
+  "name": "Lambda Function",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "AWS Lambda"
+ },
+ {
+  "key": "res-amazon-ec2-ami",
+  "name": "AMI",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-aws-microservice-extractor-for-net",
+  "name": "AWS Microservice Extractor for .NET",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-auto-scaling",
+  "name": "Auto Scaling",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-db-instance",
+  "name": "DB Instance",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-elastic-ip-address",
+  "name": "Elastic IP Address",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-instance-with-cloudwatch",
+  "name": "Instance with CloudWatch",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-instance",
+  "name": "Instance",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-instances",
+  "name": "Instances",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-rescue",
+  "name": "Rescue",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-ec2-spot-instance",
+  "name": "Spot Instance",
+  "kind": "resource",
+  "category": "Compute",
+  "service": "Amazon EC2"
+ },
+ {
+  "key": "res-amazon-elastic-container-registry-image",
+  "name": "Image",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Registry"
+ },
+ {
+  "key": "res-amazon-elastic-container-registry-registry",
+  "name": "Registry",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Registry"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-container-1",
+  "name": "Container 1",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-container-2",
+  "name": "Container 2",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-container-3",
+  "name": "Container 3",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-copiiot-cli",
+  "name": "CopiIoT CLI",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-ecs-service-connect",
+  "name": "ECS Service Connect",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-service",
+  "name": "Service",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-container-service-task",
+  "name": "Task",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Container Service"
+ },
+ {
+  "key": "res-amazon-elastic-kubernetes-service-eks-on-outposts",
+  "name": "EKS on Outposts",
+  "kind": "resource",
+  "category": "Containers",
+  "service": "Amazon Elastic Kubernetes Service"
+ },
+ {
+  "key": "res-aws-database-migration-service-database-migration-workflow-or-job",
+  "name": "Database migration workflow or job",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "AWS Database Migration Service"
+ },
+ {
+  "key": "res-amazon-aurora-instance",
+  "name": "Amazon Aurora Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-mariadb-instance-alternate",
+  "name": "Amazon Aurora MariaDB Instance Alternate",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-mariadb-instance",
+  "name": "Amazon Aurora MariaDB Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-mysql-instance-alternate",
+  "name": "Amazon Aurora MySQL Instance Alternate",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-mysql-instance",
+  "name": "Amazon Aurora MySQL Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-oracle-instance-alternate",
+  "name": "Amazon Aurora Oracle Instance Alternate",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-oracle-instance",
+  "name": "Amazon Aurora Oracle Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-piops-instance",
+  "name": "Amazon Aurora PIOPS Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-postgresql-instance-alternate",
+  "name": "Amazon Aurora PostgreSQL Instance Alternate",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-postgresql-instance",
+  "name": "Amazon Aurora PostgreSQL Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-sql-server-instance-alternate",
+  "name": "Amazon Aurora SQL Server Instance Alternate",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-sql-server-instance",
+  "name": "Amazon Aurora SQL Server Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-aurora-amazon-aurora-instance-alternate",
+  "name": "Amazon Aurora Instance alternate",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon Aurora"
+ },
+ {
+  "key": "res-amazon-aurora-amazon-rds-instance-aternate",
+  "name": "Amazon RDS Instance Aternate",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon Aurora"
+ },
+ {
+  "key": "res-amazon-aurora-amazon-rds-instance",
+  "name": "Amazon RDS Instance",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon Aurora"
+ },
+ {
+  "key": "res-amazon-aurora-trusted-language-extensions-for-postgresql",
+  "name": "Trusted Language Extensions for PostgreSQL",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon Aurora"
+ },
+ {
+  "key": "res-amazon-documentdb-elastic-clusters",
+  "name": "Elastic Clusters",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DocumentDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-amazon-dynamodb-accelerator",
+  "name": "Amazon DynamoDB Accelerator",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-attribute",
+  "name": "Attribute",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-attributes",
+  "name": "Attributes",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-global-secondary-index",
+  "name": "Global secondary index",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-item",
+  "name": "Item",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-items",
+  "name": "Items",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-standard-access-table-class",
+  "name": "Standard Access Table Class",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-standard-infrequent-access-table-class",
+  "name": "Standard Infrequent Access Table Class",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-stream",
+  "name": "Stream",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-dynamodb-table",
+  "name": "Table",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon DynamoDB"
+ },
+ {
+  "key": "res-amazon-elasticache-cache-node",
+  "name": "Cache Node",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon ElastiCache"
+ },
+ {
+  "key": "res-amazon-elasticache-elasticache-for-memcached",
+  "name": "ElastiCache for Memcached",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon ElastiCache"
+ },
+ {
+  "key": "res-amazon-elasticache-elasticache-for-redis",
+  "name": "ElastiCache for Redis",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon ElastiCache"
+ },
+ {
+  "key": "res-amazon-elasticache-elasticache-for-valkey",
+  "name": "ElastiCache for Valkey",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon ElastiCache"
+ },
+ {
+  "key": "res-amazon-rds-proxy-instance-alternate",
+  "name": "Amazon RDS Proxy Instance Alternate",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-rds-proxy-instance",
+  "name": "Amazon RDS Proxy Instance",
+  "kind": "resource",
+  "category": "Databases"
+ },
+ {
+  "key": "res-amazon-rds-blue-green-deployments",
+  "name": "Blue Green Deployments",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon RDS"
+ },
+ {
+  "key": "res-amazon-rds-multi-az-db-cluster",
+  "name": "Multi-AZ DB Cluster",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon RDS"
+ },
+ {
+  "key": "res-amazon-rds-multi-az",
+  "name": "Multi-AZ",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon RDS"
+ },
+ {
+  "key": "res-amazon-rds-optimized-writes",
+  "name": "Optimized Writes",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon RDS"
+ },
+ {
+  "key": "res-amazon-rds-trusted-language-extensions-for-postgresql",
+  "name": "Trusted Language Extensions for PostgreSQL",
+  "kind": "resource",
+  "category": "Databases",
+  "service": "Amazon RDS"
+ },
+ {
+  "key": "res-aws-cloud9-cloud9",
+  "name": "Cloud9",
+  "kind": "resource",
+  "category": "Developer tools",
+  "service": "AWS Cloud9"
+ },
+ {
+  "key": "res-aws-amplify-aws-amplify-studio",
+  "name": "AWS Amplify Studio",
+  "kind": "resource",
+  "category": "Front-end web and mobile",
+  "service": "AWS Amplify"
+ },
+ {
+  "key": "res-amazon-location-service-geofence",
+  "name": "Geofence",
+  "kind": "resource",
+  "category": "Front-end web and mobile",
+  "service": "Amazon Location Service"
+ },
+ {
+  "key": "res-amazon-location-service-map",
+  "name": "Map",
+  "kind": "resource",
+  "category": "Front-end web and mobile",
+  "service": "Amazon Location Service"
+ },
+ {
+  "key": "res-amazon-location-service-place",
+  "name": "Place",
+  "kind": "resource",
+  "category": "Front-end web and mobile",
+  "service": "Amazon Location Service"
+ },
+ {
+  "key": "res-amazon-location-service-routes",
+  "name": "Routes",
+  "kind": "resource",
+  "category": "Front-end web and mobile",
+  "service": "Amazon Location Service"
+ },
+ {
+  "key": "res-amazon-location-service-track",
+  "name": "Track",
+  "kind": "resource",
+  "category": "Front-end web and mobile",
+  "service": "Amazon Location Service"
+ },
+ {
+  "key": "gen-aws-management-console",
+  "name": "AWS Management Console",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-aws-management-console-dark"
+ },
+ {
+  "key": "gen-alert",
+  "name": "Alert",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-alert-dark"
+ },
+ {
+  "key": "gen-authenticated-user",
+  "name": "Authenticated User",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-authenticated-user-dark"
+ },
+ {
+  "key": "gen-camera",
+  "name": "Camera",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-camera-dark"
+ },
+ {
+  "key": "gen-chat",
+  "name": "Chat",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-chat-dark"
+ },
+ {
+  "key": "gen-client",
+  "name": "Client",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-client-dark"
+ },
+ {
+  "key": "gen-cold-storage",
+  "name": "Cold Storage",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-cold-storage-dark"
+ },
+ {
+  "key": "gen-credentials",
+  "name": "Credentials",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-credentials-dark"
+ },
+ {
+  "key": "gen-data-stream",
+  "name": "Data Stream",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-data-stream-dark"
+ },
+ {
+  "key": "gen-data-table",
+  "name": "Data Table",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-data-table-dark"
+ },
+ {
+  "key": "gen-database",
+  "name": "Database",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-database-dark"
+ },
+ {
+  "key": "gen-disk",
+  "name": "Disk",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-disk-dark"
+ },
+ {
+  "key": "gen-document",
+  "name": "Document",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-document-dark"
+ },
+ {
+  "key": "gen-documents",
+  "name": "Documents",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-documents-dark"
+ },
+ {
+  "key": "gen-email",
+  "name": "Email",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-email-dark"
+ },
+ {
+  "key": "gen-firewall",
+  "name": "Firewall",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-firewall-dark"
+ },
+ {
+  "key": "gen-folder",
+  "name": "Folder",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-folder-dark"
+ },
+ {
+  "key": "gen-folders",
+  "name": "Folders",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-folders-dark"
+ },
+ {
+  "key": "gen-forums",
+  "name": "Forums",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-forums-dark"
+ },
+ {
+  "key": "gen-gear",
+  "name": "Gear",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-gear-dark"
+ },
+ {
+  "key": "gen-generic-application",
+  "name": "Generic Application",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-generic-application-dark"
+ },
+ {
+  "key": "gen-git-repository",
+  "name": "Git Repository",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-git-repository-dark"
+ },
+ {
+  "key": "gen-globe",
+  "name": "Globe",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-globe-dark"
+ },
+ {
+  "key": "gen-internet-alt1",
+  "name": "Internet alt1",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-internet-alt1-dark"
+ },
+ {
+  "key": "gen-internet-alt2",
+  "name": "Internet alt2",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-internet-alt2-dark"
+ },
+ {
+  "key": "gen-internet",
+  "name": "Internet",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-internet-dark"
+ },
+ {
+  "key": "gen-json-script",
+  "name": "JSON Script",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-json-script-dark"
+ },
+ {
+  "key": "gen-logs",
+  "name": "Logs",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-logs-dark"
+ },
+ {
+  "key": "gen-magnifying-glass",
+  "name": "Magnifying Glass",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-magnifying-glass-dark"
+ },
+ {
+  "key": "gen-metrics",
+  "name": "Metrics",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-metrics-dark"
+ },
+ {
+  "key": "gen-mobile-client",
+  "name": "Mobile client",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-mobile-client-dark"
+ },
+ {
+  "key": "gen-multimedia",
+  "name": "Multimedia",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-multimedia-dark"
+ },
+ {
+  "key": "gen-office-building",
+  "name": "Office building",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-office-building-dark"
+ },
+ {
+  "key": "gen-programming-language",
+  "name": "Programming Language",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-programming-language-dark"
+ },
+ {
+  "key": "gen-question",
+  "name": "Question",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-question-dark"
+ },
+ {
+  "key": "gen-recover",
+  "name": "Recover",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-recover-dark"
+ },
+ {
+  "key": "gen-saml-token",
+  "name": "SAML token",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-saml-token-dark"
+ },
+ {
+  "key": "gen-sdk",
+  "name": "SDK",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-sdk-dark"
+ },
+ {
+  "key": "gen-ssl-padlock",
+  "name": "SSL padlock",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-ssl-padlock-dark"
+ },
+ {
+  "key": "gen-server",
+  "name": "Server",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-server-dark"
+ },
+ {
+  "key": "gen-servers",
+  "name": "Servers",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-servers-dark"
+ },
+ {
+  "key": "gen-shield",
+  "name": "Shield",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-shield-dark"
+ },
+ {
+  "key": "gen-source-code",
+  "name": "Source Code",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-source-code-dark"
+ },
+ {
+  "key": "gen-tape-storage",
+  "name": "Tape storage",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-tape-storage-dark"
+ },
+ {
+  "key": "gen-toolkit",
+  "name": "Toolkit",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-toolkit-dark"
+ },
+ {
+  "key": "gen-user",
+  "name": "User",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-user-dark"
+ },
+ {
+  "key": "gen-users",
+  "name": "Users",
+  "kind": "general",
+  "category": "General",
+  "dark": "gen-users-dark"
+ },
+ {
+  "key": "res-aws-iot-core-device-advisor",
+  "name": "Device Advisor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Core"
+ },
+ {
+  "key": "res-aws-iot-core-device-location",
+  "name": "Device Location",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Core"
+ },
+ {
+  "key": "res-aws-iot-device-defender-iot-device-jobs",
+  "name": "IoT Device Jobs",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Device Defender"
+ },
+ {
+  "key": "res-aws-iot-device-management-fleet-hub",
+  "name": "Fleet Hub",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Device Management"
+ },
+ {
+  "key": "res-aws-iot-device-tester",
+  "name": "AWS IoT Device Tester",
+  "kind": "resource",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "res-aws-iot-greengrass-artifact",
+  "name": "Artifact",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-component-machine-learning",
+  "name": "Component Machine Learning",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-component-nucleus",
+  "name": "Component Nucleus",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-component-private",
+  "name": "Component Private",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-component-public",
+  "name": "Component Public",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-component",
+  "name": "Component",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-connector",
+  "name": "Connector",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-interprocess-communication",
+  "name": "Interprocess Communication",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-protocol",
+  "name": "Protocol",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-recipe",
+  "name": "Recipe",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-greengrass-stream-manager",
+  "name": "Stream Manager",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT Greengrass"
+ },
+ {
+  "key": "res-aws-iot-hardware-board",
+  "name": "AWS IoT Hardware Board",
+  "kind": "resource",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "res-aws-iot-rule",
+  "name": "AWS IoT Rule",
+  "kind": "resource",
+  "category": "Internet of Things"
+ },
+ {
+  "key": "res-aws-iot-sitewise-asset-hierarchy",
+  "name": "Asset Hierarchy",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT SiteWise"
+ },
+ {
+  "key": "res-aws-iot-sitewise-asset-model",
+  "name": "Asset Model",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT SiteWise"
+ },
+ {
+  "key": "res-aws-iot-sitewise-asset-properties",
+  "name": "Asset Properties",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT SiteWise"
+ },
+ {
+  "key": "res-aws-iot-sitewise-asset",
+  "name": "Asset",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT SiteWise"
+ },
+ {
+  "key": "res-aws-iot-sitewise-data-streams",
+  "name": "Data Streams",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT SiteWise"
+ },
+ {
+  "key": "res-aws-iot-action",
+  "name": "Action",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-actuator",
+  "name": "Actuator",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-alexa-enabled-device",
+  "name": "Alexa Enabled Device",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-alexa-skill",
+  "name": "Alexa Skill",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-alexa-voice-service",
+  "name": "Alexa Voice Service",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-certificate",
+  "name": "Certificate",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-desired-state",
+  "name": "Desired State",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-device-gateway",
+  "name": "Device Gateway",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-echo",
+  "name": "Echo",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-fire-tv-stick",
+  "name": "Fire TV Stick",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-fire-tv",
+  "name": "Fire TV",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-http2-protocol",
+  "name": "HTTP2 Protocol",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-http-protocol",
+  "name": "HTTP Protocol",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-lambda-function",
+  "name": "Lambda Function",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-lorawan-protocol",
+  "name": "LoRaWAN Protocol",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-mqtt-protocol",
+  "name": "MQTT Protocol",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-over-air-update",
+  "name": "Over Air Update",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-policy",
+  "name": "Policy",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-reported-state",
+  "name": "Reported State",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-sailboat",
+  "name": "Sailboat",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-sensor",
+  "name": "Sensor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-servo",
+  "name": "Servo",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-shadow",
+  "name": "Shadow",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-simulator",
+  "name": "Simulator",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-bank",
+  "name": "Thing Bank",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-bicycle",
+  "name": "Thing Bicycle",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-camera",
+  "name": "Thing Camera",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-car",
+  "name": "Thing Car",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-cart",
+  "name": "Thing Cart",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-coffee-pot",
+  "name": "Thing Coffee Pot",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-door-lock",
+  "name": "Thing Door Lock",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-factory",
+  "name": "Thing Factory",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-freertos-device",
+  "name": "Thing FreeRTOS Device",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-generic",
+  "name": "Thing Generic",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-house",
+  "name": "Thing House",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-humidity-sensor",
+  "name": "Thing Humidity Sensor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-industrial-pc",
+  "name": "Thing Industrial PC",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-lightbulb",
+  "name": "Thing Lightbulb",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-medical-emergency",
+  "name": "Thing Medical Emergency",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-plc",
+  "name": "Thing PLC",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-police-emergency",
+  "name": "Thing Police Emergency",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-relay",
+  "name": "Thing Relay",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-stacklight",
+  "name": "Thing Stacklight",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-temperature-humidity-sensor",
+  "name": "Thing Temperature Humidity Sensor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-temperature-sensor",
+  "name": "Thing Temperature Sensor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-temperature-vibration-sensor",
+  "name": "Thing Temperature Vibration Sensor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-thermostat",
+  "name": "Thing Thermostat",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-travel",
+  "name": "Thing Travel",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-utility",
+  "name": "Thing Utility",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-vibration-sensor",
+  "name": "Thing Vibration Sensor",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-thing-windfarm",
+  "name": "Thing Windfarm",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-iot-topic",
+  "name": "Topic",
+  "kind": "resource",
+  "category": "Internet of Things",
+  "service": "AWS IoT"
+ },
+ {
+  "key": "res-aws-cloudformation-change-set",
+  "name": "Change Set",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS CloudFormation"
+ },
+ {
+  "key": "res-aws-cloudformation-stack",
+  "name": "Stack",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS CloudFormation"
+ },
+ {
+  "key": "res-aws-cloudformation-template",
+  "name": "Template",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS CloudFormation"
+ },
+ {
+  "key": "res-aws-cloudtrail-cloudtrail-lake",
+  "name": "CloudTrail Lake",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS CloudTrail"
+ },
+ {
+  "key": "res-aws-license-manager-application-discovery",
+  "name": "Application Discovery",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS License Manager"
+ },
+ {
+  "key": "res-aws-license-manager-license-blending",
+  "name": "License Blending",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS License Manager"
+ },
+ {
+  "key": "res-aws-organizations-account",
+  "name": "Account",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Organizations"
+ },
+ {
+  "key": "res-aws-organizations-management-account",
+  "name": "Management Account",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Organizations"
+ },
+ {
+  "key": "res-aws-organizations-organizational-unit",
+  "name": "Organizational Unit",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Organizations"
+ },
+ {
+  "key": "res-aws-systems-manager-application-manager",
+  "name": "Application Manager",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-automation",
+  "name": "Automation",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-change-calendar",
+  "name": "Change Calendar",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-change-manager",
+  "name": "Change Manager",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-compliance",
+  "name": "Compliance",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-distributor",
+  "name": "Distributor",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-documents",
+  "name": "Documents",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-incident-manager",
+  "name": "Incident Manager",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-inventory",
+  "name": "Inventory",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-maintenance-windows",
+  "name": "Maintenance Windows",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-opscenter",
+  "name": "OpsCenter",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-parameter-store",
+  "name": "Parameter Store",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-patch-manager",
+  "name": "Patch Manager",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-run-command",
+  "name": "Run Command",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-session-manager",
+  "name": "Session Manager",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-systems-manager-state-manager",
+  "name": "State Manager",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Systems Manager"
+ },
+ {
+  "key": "res-aws-trusted-advisor-checklist-cost",
+  "name": "Checklist Cost",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Trusted Advisor"
+ },
+ {
+  "key": "res-aws-trusted-advisor-checklist-fault-tolerant",
+  "name": "Checklist Fault Tolerant",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Trusted Advisor"
+ },
+ {
+  "key": "res-aws-trusted-advisor-checklist-performance",
+  "name": "Checklist Performance",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Trusted Advisor"
+ },
+ {
+  "key": "res-aws-trusted-advisor-checklist-security",
+  "name": "Checklist Security",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Trusted Advisor"
+ },
+ {
+  "key": "res-aws-trusted-advisor-checklist",
+  "name": "Checklist",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "AWS Trusted Advisor"
+ },
+ {
+  "key": "res-amazon-cloudwatch-alarm",
+  "name": "Alarm",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-cross-account-observability",
+  "name": "Cross account Observability",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-data-protection",
+  "name": "Data Protection",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-event-event-based",
+  "name": "Event Event Based",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-event-time-based",
+  "name": "Event Time Based",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-evidently",
+  "name": "Evidently",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-logs",
+  "name": "Logs",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-metrics-insights",
+  "name": "Metrics Insights",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-rum",
+  "name": "RUM",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-rule",
+  "name": "Rule",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-amazon-cloudwatch-synthetics",
+  "name": "Synthetics",
+  "kind": "resource",
+  "category": "Management and governance",
+  "service": "Amazon CloudWatch"
+ },
+ {
+  "key": "res-aws-cloud-digital-interface",
+  "name": "AWS Cloud Digital Interface",
+  "kind": "resource",
+  "category": "Media services"
+ },
+ {
+  "key": "res-aws-elemental-mediaconnect-mediaconnect-gateway",
+  "name": "MediaConnect Gateway",
+  "kind": "resource",
+  "category": "Media services",
+  "service": "AWS Elemental MediaConnect"
+ },
+ {
+  "key": "res-aws-application-discovery-service-aws-agentless-collector",
+  "name": "AWS Agentless Collector",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Application Discovery Service"
+ },
+ {
+  "key": "res-aws-application-discovery-service-aws-discovery-agent",
+  "name": "AWS Discovery Agent",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Application Discovery Service"
+ },
+ {
+  "key": "res-aws-application-discovery-service-migration-evaluator-collector",
+  "name": "Migration Evaluator Collector",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Application Discovery Service"
+ },
+ {
+  "key": "res-aws-datasync-discovery",
+  "name": "Discovery",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS DataSync"
+ },
+ {
+  "key": "res-aws-datasync-agent",
+  "name": "Agent",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Datasync"
+ },
+ {
+  "key": "res-aws-mainframe-modernization-analyzer",
+  "name": "Analyzer",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Mainframe Modernization"
+ },
+ {
+  "key": "res-aws-mainframe-modernization-compiler",
+  "name": "Compiler",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Mainframe Modernization"
+ },
+ {
+  "key": "res-aws-mainframe-modernization-converter",
+  "name": "Converter",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Mainframe Modernization"
+ },
+ {
+  "key": "res-aws-mainframe-modernization-developer",
+  "name": "Developer",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Mainframe Modernization"
+ },
+ {
+  "key": "res-aws-mainframe-modernization-runtime",
+  "name": "Runtime",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Mainframe Modernization"
+ },
+ {
+  "key": "res-aws-transfer-family-aws-as2",
+  "name": "AWS AS2",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Transfer Family"
+ },
+ {
+  "key": "res-aws-transfer-family-aws-ftps",
+  "name": "AWS FTPS",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Transfer Family"
+ },
+ {
+  "key": "res-aws-transfer-family-aws-ftp",
+  "name": "AWS FTP",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Transfer Family"
+ },
+ {
+  "key": "res-aws-transfer-family-aws-sftp",
+  "name": "AWS SFTP",
+  "kind": "resource",
+  "category": "Migration and modernization",
+  "service": "AWS Transfer Family"
+ },
+ {
+  "key": "res-aws-app-mesh-mesh",
+  "name": "Mesh",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS App Mesh"
+ },
+ {
+  "key": "res-aws-app-mesh-virtual-gateway",
+  "name": "Virtual Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS App Mesh"
+ },
+ {
+  "key": "res-aws-app-mesh-virtual-node",
+  "name": "Virtual Node",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS App Mesh"
+ },
+ {
+  "key": "res-aws-app-mesh-virtual-router",
+  "name": "Virtual Router",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS App Mesh"
+ },
+ {
+  "key": "res-aws-app-mesh-virtual-service",
+  "name": "Virtual Service",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS App Mesh"
+ },
+ {
+  "key": "res-aws-cloud-map-namespace",
+  "name": "Namespace",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Cloud Map"
+ },
+ {
+  "key": "res-aws-cloud-map-resource",
+  "name": "Resource",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Cloud Map"
+ },
+ {
+  "key": "res-aws-cloud-map-service",
+  "name": "Service",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Cloud Map"
+ },
+ {
+  "key": "res-aws-cloud-wan-core-network-edge",
+  "name": "Core Network Edge",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Cloud WAN"
+ },
+ {
+  "key": "res-aws-cloud-wan-segment-network",
+  "name": "Segment Network",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Cloud WAN"
+ },
+ {
+  "key": "res-aws-cloud-wan-transit-gateway-route-table-attachment",
+  "name": "Transit Gateway Route Table Attachment",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Cloud WAN"
+ },
+ {
+  "key": "res-aws-direct-connect-gateway",
+  "name": "Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Direct Connect"
+ },
+ {
+  "key": "res-aws-transit-gateway-attachment",
+  "name": "Attachment",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "AWS Transit Gateway"
+ },
+ {
+  "key": "res-amazon-api-gateway-endpoint",
+  "name": "Endpoint",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon API Gateway"
+ },
+ {
+  "key": "res-amazon-cloudfront-download-distribution",
+  "name": "Download Distribution",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon CloudFront"
+ },
+ {
+  "key": "res-amazon-cloudfront-edge-location",
+  "name": "Edge Location",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon CloudFront"
+ },
+ {
+  "key": "res-amazon-cloudfront-functions",
+  "name": "Functions",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon CloudFront"
+ },
+ {
+  "key": "res-amazon-cloudfront-streaming-distribution",
+  "name": "Streaming Distribution",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon CloudFront"
+ },
+ {
+  "key": "res-amazon-route-53-hosted-zone",
+  "name": "Amazon Route 53 Hosted Zone",
+  "kind": "resource",
+  "category": "Networking and content delivery"
+ },
+ {
+  "key": "res-amazon-route-53-readiness-checks",
+  "name": "Readiness Checks",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon Route 53"
+ },
+ {
+  "key": "res-amazon-route-53-resolver-dns-firewall",
+  "name": "Resolver DNS Firewall",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon Route 53"
+ },
+ {
+  "key": "res-amazon-route-53-resolver-query-logging",
+  "name": "Resolver Query Logging",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon Route 53"
+ },
+ {
+  "key": "res-amazon-route-53-resolver",
+  "name": "Resolver",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon Route 53"
+ },
+ {
+  "key": "res-amazon-route-53-route-table",
+  "name": "Route Table",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon Route 53"
+ },
+ {
+  "key": "res-amazon-route-53-routing-controls",
+  "name": "Routing Controls",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon Route 53"
+ },
+ {
+  "key": "res-amazon-vpc-carrier-gateway",
+  "name": "Carrier Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-customer-gateway",
+  "name": "Customer Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-elastic-network-adapter",
+  "name": "Elastic Network Adapter",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-elastic-network-interface",
+  "name": "Elastic Network Interface",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-endpoints",
+  "name": "Endpoints",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-flow-logs",
+  "name": "Flow Logs",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-internet-gateway",
+  "name": "Internet Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-nat-gateway",
+  "name": "NAT Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-network-access-analyzer",
+  "name": "Network Access Analyzer",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-network-access-control-list",
+  "name": "Network Access Control List",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-peering-connection",
+  "name": "Peering Connection",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-reachability-analyzer",
+  "name": "Reachability Analyzer",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-router",
+  "name": "Router",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-traffic-mirroring",
+  "name": "Traffic Mirroring",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-vpn-connection",
+  "name": "VPN Connection",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-vpn-gateway",
+  "name": "VPN Gateway",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-amazon-vpc-virtual-private-cloud-vpc",
+  "name": "Virtual private cloud VPC",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Amazon VPC"
+ },
+ {
+  "key": "res-elastic-load-balancing-application-load-balancer",
+  "name": "Application Load Balancer",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Elastic Load Balancing"
+ },
+ {
+  "key": "res-elastic-load-balancing-classic-load-balancer",
+  "name": "Classic Load Balancer",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Elastic Load Balancing"
+ },
+ {
+  "key": "res-elastic-load-balancing-gateway-load-balancer",
+  "name": "Gateway Load Balancer",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Elastic Load Balancing"
+ },
+ {
+  "key": "res-elastic-load-balancing-network-load-balancer",
+  "name": "Network Load Balancer",
+  "kind": "resource",
+  "category": "Networking and content delivery",
+  "service": "Elastic Load Balancing"
+ },
+ {
+  "key": "res-amazon-braket-chandelier",
+  "name": "Chandelier",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-chip",
+  "name": "Chip",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-embedded-simulator",
+  "name": "Embedded Simulator",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-managed-simulator",
+  "name": "Managed Simulator",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-noise-simulator",
+  "name": "Noise Simulator",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-qpu",
+  "name": "QPU",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-simulator-1",
+  "name": "Simulator 1",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-simulator-2",
+  "name": "Simulator 2",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-simulator-3",
+  "name": "Simulator 3",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-simulator-4",
+  "name": "Simulator 4",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-simulator",
+  "name": "Simulator",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-state-vector",
+  "name": "State Vector",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-amazon-braket-tensor-network",
+  "name": "Tensor Network",
+  "kind": "resource",
+  "category": "Quantum technologies",
+  "service": "Amazon Braket"
+ },
+ {
+  "key": "res-aws-certificate-manager-certificate-authority",
+  "name": "Certificate Authority",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Certificate Manager"
+ },
+ {
+  "key": "res-aws-directory-service-ad-connector",
+  "name": "AD Connector",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Directory Service"
+ },
+ {
+  "key": "res-aws-directory-service-aws-managed-microsoft-ad",
+  "name": "AWS Managed Microsoft AD",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Directory Service"
+ },
+ {
+  "key": "res-aws-directory-service-simple-ad",
+  "name": "Simple AD",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Directory Service"
+ },
+ {
+  "key": "res-aws-identity-access-management-aws-sts-alternate",
+  "name": "AWS STS Alternate",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-aws-sts",
+  "name": "AWS STS",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-add-on",
+  "name": "Add on",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-data-encryption-key",
+  "name": "Data Encryption Key",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-encrypted-data",
+  "name": "Encrypted Data",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-iam-access-analyzer",
+  "name": "IAM Access Analyzer",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-iam-roles-anywhere",
+  "name": "IAM Roles Anywhere",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-long-term-security-credential",
+  "name": "Long Term Security Credential",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-mfa-token",
+  "name": "MFA Token",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-permissions",
+  "name": "Permissions",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-role",
+  "name": "Role",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-identity-access-management-temporary-security-credential",
+  "name": "Temporary Security Credential",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Identity Access Management"
+ },
+ {
+  "key": "res-aws-key-management-service-external-key-store",
+  "name": "External Key Store",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Key Management Service"
+ },
+ {
+  "key": "res-aws-network-firewall-endpoints",
+  "name": "Endpoints",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Network Firewall"
+ },
+ {
+  "key": "res-aws-security-hub-finding",
+  "name": "Finding",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Security Hub"
+ },
+ {
+  "key": "res-aws-shield-aws-shield-advanced",
+  "name": "AWS Shield Advanced",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS Shield"
+ },
+ {
+  "key": "res-aws-waf-bad-bot",
+  "name": "Bad Bot",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-aws-waf-bot-control",
+  "name": "Bot Control",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-aws-waf-bot",
+  "name": "Bot",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-aws-waf-filtering-rule",
+  "name": "Filtering Rule",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-aws-waf-labels",
+  "name": "Labels",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-aws-waf-managed-rule",
+  "name": "Managed Rule",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-aws-waf-rule",
+  "name": "Rule",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "AWS WAF"
+ },
+ {
+  "key": "res-amazon-inspector-agent",
+  "name": "Agent",
+  "kind": "resource",
+  "category": "Security, identity and compliance",
+  "service": "Amazon Inspector"
+ },
+ {
+  "key": "res-aws-backup-aws-backup-support-for-vmware-workloads",
+  "name": "AWS Backup Support for VMware Workloads",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-aws-backup-for-aws-cloudformation",
+  "name": "AWS Backup for AWS CloudFormation",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-aws-backup-support-for-amazon-fsx-for-netapp-ontap",
+  "name": "AWS Backup support for Amazon FSx for NetApp ONTAP",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-aws-backup-support-for-amazon-s3",
+  "name": "AWS Backup support for Amazon S3",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-audit-manager",
+  "name": "Audit Manager",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-backup-plan",
+  "name": "Backup Plan",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-backup-restore",
+  "name": "Backup Restore",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-backup-vault",
+  "name": "Backup Vault",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-compliance-reporting",
+  "name": "Compliance Reporting",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-compute",
+  "name": "Compute",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-database",
+  "name": "Database",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-gateway",
+  "name": "Gateway",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-legal-hold",
+  "name": "Legal Hold",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-recovery-point-objective",
+  "name": "Recovery Point Objective",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-recovery-time-objective",
+  "name": "Recovery Time Objective",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-storage",
+  "name": "Storage",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-vault-lock",
+  "name": "Vault Lock",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-virtual-machine-monitor",
+  "name": "Virtual Machine Monitor",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-backup-virtual-machine",
+  "name": "Virtual Machine",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Backup"
+ },
+ {
+  "key": "res-aws-snowball-snowball-import-export",
+  "name": "Snowball Import Export",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Snowball"
+ },
+ {
+  "key": "res-aws-storage-gateway-amazon-fsx-file-gateway",
+  "name": "Amazon FSx File Gateway",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-amazon-s3-file-gateway",
+  "name": "Amazon S3 File Gateway",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-cached-volume",
+  "name": "Cached Volume",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-file-gateway",
+  "name": "File Gateway",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-noncached-volume",
+  "name": "Noncached Volume",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-tape-gateway",
+  "name": "Tape Gateway",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-virtual-tape-library",
+  "name": "Virtual Tape Library",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-aws-storage-gateway-volume-gateway",
+  "name": "Volume Gateway",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "AWS Storage Gateway"
+ },
+ {
+  "key": "res-amazon-elastic-block-store-amazon-data-lifecycle-manager",
+  "name": "Amazon Data Lifecycle Manager",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic Block Store"
+ },
+ {
+  "key": "res-amazon-elastic-block-store-multiple-volumes",
+  "name": "Multiple Volumes",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic Block Store"
+ },
+ {
+  "key": "res-amazon-elastic-block-store-snapshot",
+  "name": "Snapshot",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic Block Store"
+ },
+ {
+  "key": "res-amazon-elastic-block-store-volume-gp3",
+  "name": "Volume gp3",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic Block Store"
+ },
+ {
+  "key": "res-amazon-elastic-block-store-volume",
+  "name": "Volume",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic Block Store"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-efs-intelligent-tiering",
+  "name": "EFS Intelligent Tiering",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-efs-one-zone-infrequent-access",
+  "name": "EFS One Zone Infrequent Access",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-efs-one-zone",
+  "name": "EFS One Zone",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-efs-standard-infrequent-access",
+  "name": "EFS Standard Infrequent Access",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-efs-standard",
+  "name": "EFS Standard",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-elastic-throughput",
+  "name": "Elastic Throughput",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-elastic-file-system-file-system",
+  "name": "File System",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Elastic File System"
+ },
+ {
+  "key": "res-amazon-file-cache-hybrid-nfs-linked-datasets",
+  "name": "Hybrid NFS linked datasets",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon File Cache"
+ },
+ {
+  "key": "res-amazon-file-cache-on-premises-nfs-linked-datasets",
+  "name": "On premises NFS linked datasets",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon File Cache"
+ },
+ {
+  "key": "res-amazon-file-cache-s3-linked-datasets",
+  "name": "S3 linked datasets",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon File Cache"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-glacier-archive",
+  "name": "Archive",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service Glacier"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-glacier-vault",
+  "name": "Vault",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service Glacier"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-bucket-with-objects",
+  "name": "Bucket With Objects",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-bucket",
+  "name": "Bucket",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-directory-bucket",
+  "name": "Directory bucket",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-general-access-points",
+  "name": "General Access Points",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-object",
+  "name": "Object",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-batch-operations",
+  "name": "S3 Batch Operations",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-express-one-zone",
+  "name": "S3 Express One Zone",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-files",
+  "name": "S3 Files",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-glacier-deep-archive",
+  "name": "S3 Glacier Deep Archive",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-glacier-flexible-retrieval",
+  "name": "S3 Glacier Flexible Retrieval",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-glacier-instant-retrieval",
+  "name": "S3 Glacier Instant Retrieval",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-intelligent-tiering",
+  "name": "S3 Intelligent Tiering",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-multi-region-access-points",
+  "name": "S3 Multi-Region Access Points",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-object-lambda-access-points",
+  "name": "S3 Object Lambda Access Points",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-object-lambda",
+  "name": "S3 Object Lambda",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-object-lock",
+  "name": "S3 Object Lock",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-on-outposts",
+  "name": "S3 On Outposts",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-one-zone-ia",
+  "name": "S3 One Zone IA",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-replication-time-control",
+  "name": "S3 Replication Time Control",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-replication",
+  "name": "S3 Replication",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-select",
+  "name": "S3 Select",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-standard-ia",
+  "name": "S3 Standard IA",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-standard",
+  "name": "S3 Standard",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-storage-lens",
+  "name": "S3 Storage Lens",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-tables",
+  "name": "S3 Tables",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-s3-vectors",
+  "name": "S3 Vectors",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ },
+ {
+  "key": "res-amazon-simple-storage-service-vpc-access-points",
+  "name": "VPC Access Points",
+  "kind": "resource",
+  "category": "Storage",
+  "service": "Amazon Simple Storage Service"
+ }
+]

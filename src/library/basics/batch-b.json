@@ -1,0 +1,137 @@
+{
+  "svc-amazon-aurora": {
+    "q": "What is Amazon Aurora?",
+    "a": "Aurora is a relational database from AWS that's compatible with MySQL and PostgreSQL, so the code, tools and apps you use with those work with it too. It's part of RDS (Relational Database Service): you pick Aurora MySQL or Aurora PostgreSQL as the engine, and RDS handles patching, backups and repairs. Aurora sets up the database as a cluster of servers kept in sync by replication, and its storage grows by itself as data is added, so there's no disk size to pick.",
+    "more": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+  },
+  "svc-amazon-dynamodb": {
+    "q": "What is Amazon DynamoDB?",
+    "a": "DynamoDB is a NoSQL database that AWS runs entirely: there are no servers to set up, no versions to upgrade and no maintenance windows. Records, called items, are read and written by key, such as a shopping cart by its user's ID, in single-digit milliseconds whether the app has 100 users or 100 million. There are no joins, so AWS recommends shaping tables around the reads the app makes instead of splitting data up to join later.",
+    "more": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html"
+  },
+  "svc-amazon-elasticache": {
+    "q": "What is Amazon ElastiCache?",
+    "a": "ElastiCache runs an in-memory cache for you, with Valkey, Redis OSS or Memcached as the engine. An app keeps data it reads often there, such as the result of a slow database query, and gets it back from memory instead of asking the database again. A serverless cache scales itself to the app's use, while a node-based cluster runs on the type and number of servers, called nodes, that you pick.",
+    "more": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html"
+  },
+  "svc-amazon-documentdb": {
+    "q": "What is Amazon DocumentDB?",
+    "a": "DocumentDB is a document database: it keeps each record as a JSON-style document instead of a row in a table. It's compatible with MongoDB, so apps can use the same code, drivers and tools, and AWS runs the servers. Storage grows by itself as data is added, and read-only replicas, extra servers that share that storage, can take on more of the reads. If the main server fails, a replica takes over.",
+    "more": "https://docs.aws.amazon.com/documentdb/latest/developerguide/what-is.html"
+  },
+  "svc-amazon-neptune": {
+    "q": "What is Amazon Neptune?",
+    "a": "Neptune is a graph database: it holds things and the links between them, such as people, who they follow and what they like, and it's built to store billions of links and follow them in milliseconds. Queries are written in Gremlin, openCypher or SPARQL, which are query languages made for graphs. It's used for things like recommendations and fraud detection, and AWS handles the hardware, patching and backups.",
+    "more": "https://docs.aws.amazon.com/neptune/latest/userguide/intro.html"
+  },
+  "svc-amazon-memorydb": {
+    "q": "What is Amazon MemoryDB?",
+    "a": "MemoryDB is a database that's compatible with Valkey and Redis OSS, with the same commands and data structures, and it keeps all of its data in memory, so reads take microseconds. It also writes the data to a transaction log kept across several Availability Zones, which it uses to fail over and recover. That lets an app use it as its main database, instead of running a cache and a separate database.",
+    "more": "https://docs.aws.amazon.com/memorydb/latest/devguide/what-is-memorydb.html"
+  },
+  "svc-amazon-keyspaces": {
+    "q": "What is Amazon Keyspaces?",
+    "a": "Keyspaces runs tables that are compatible with Apache Cassandra, an open-source database built for large amounts of data. Apps written for Cassandra can keep their code and developer tools. It's serverless: there are no servers to patch or software to install, tables scale up and down with the app's traffic, and you pay for the resources you use.",
+    "more": "https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html"
+  },
+  "svc-amazon-timestream": {
+    "q": "What is Amazon Timestream?",
+    "a": "Timestream stores time series: readings taken again and again over time, such as each server's CPU and memory use every ten seconds. With Timestream for InfluxDB, AWS runs the open-source InfluxDB database for you, and code and tools that already work with InfluxDB should work with it unchanged. It can also back the database up and keep its software up to date. The other engine, Timestream for LiveAnalytics, closed to new customers on June 20, 2025, and AWS suggests InfluxDB instead.",
+    "more": "https://docs.aws.amazon.com/timestream/latest/developerguide/timestream-for-influxdb.html"
+  },
+  "res-amazon-rds-proxy-instance": {
+    "q": "What is Amazon RDS Proxy?",
+    "a": "RDS Proxy sits between an app and its RDS database. It keeps a pool of open database connections that the app's requests share, so a sudden rush of clients doesn't swamp the database with new connections. If the database fails over to its standby, the proxy connects to the standby and keeps the app's connections open. Most apps can use it without code changes, and it can sign in to the database with credentials kept in Secrets Manager.",
+    "more": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html"
+  },
+  "svc-amazon-efs": {
+    "q": "What is Amazon EFS?",
+    "a": "EFS (Elastic File System) is a shared network drive in AWS: many servers and containers can mount the same file system at once over NFS (Network File System) and see the same files. It grows and shrinks by itself as files are added and removed, so there's no size to pick. A Regional file system keeps its data in several Availability Zones, so it stays available if one zone goes down.",
+    "more": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
+  },
+  "svc-amazon-elastic-block-store": {
+    "q": "What is Amazon EBS?",
+    "a": "EBS (Elastic Block Store) provides disks, called volumes, for EC2 instances (virtual machines). Once a volume is attached, the instance uses it like a local hard drive, to store files or install programs. Its data is copied across several servers in its Availability Zone, and snapshots save point-in-time backups that new volumes can be restored from. A volume can also be made bigger or faster without downtime.",
+    "more": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html"
+  },
+  "svc-amazon-simple-storage-service-glacier": {
+    "q": "What are the S3 Glacier storage classes?",
+    "a": "The S3 Glacier storage classes are three ways to keep files in S3 that you rarely read, such as old backups, at a lower storage price than S3 Standard. Glacier Instant Retrieval still returns a file in milliseconds. Glacier Flexible Retrieval and Glacier Deep Archive are archives: you ask S3 to restore a file first, then wait minutes to 12 hours, or 9 to 48 hours for Deep Archive. A file deleted before its minimum time, 90 days or 180 for Deep Archive, is still billed for the rest.",
+    "more": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html"
+  },
+  "svc-amazon-fsx": {
+    "q": "What is Amazon FSx?",
+    "a": "FSx runs shared file storage for you on one of four widely used file systems: NetApp ONTAP, OpenZFS, Windows File Server or Lustre, a high-performance file system. Teams usually pick the one they already know, or the one whose features and performance fit the work. Linux, Windows and macOS machines connect over standard protocols, and AWS handles the hardware, patching and backups.",
+    "more": "https://aws.amazon.com/fsx/"
+  },
+  "svc-aws-backup": {
+    "q": "What is AWS Backup?",
+    "a": "AWS Backup manages backups for many AWS services in one place, such as RDS databases, EBS volumes, EFS file systems and DynamoDB tables. You write a backup plan, say a nightly backup kept for a month, and apply it to resources, for instance everything with a certain tag. Backups sit in backup vaults and stay there even if the original is deleted, and a locked vault won't let anyone, you included, delete them early.",
+    "more": "https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html"
+  },
+  "svc-aws-storage-gateway": {
+    "q": "What is AWS Storage Gateway?",
+    "a": "Storage Gateway lets programs in your own data center use AWS storage. You run the gateway there as a virtual machine. S3 File Gateway shows S3 to those programs as a network file share, Tape Gateway gives backup software virtual tapes kept in S3 or S3 Glacier, and Volume Gateway offers disk volumes stored in S3. Frequently used data stays cached on site, so it comes back quickly.",
+    "more": "https://aws.amazon.com/storagegateway/"
+  },
+  "svc-amazon-athena": {
+    "q": "What is Amazon Athena?",
+    "a": "Athena runs SQL queries straight against files in S3, with no need to load them into a database first. You point it at the data, for example a bucket of load balancer logs, write a query in the console and get results in seconds. It's serverless, so there's nothing to set up, and you pay for the queries you run. It can also run Apache Spark code.",
+    "more": "https://docs.aws.amazon.com/athena/latest/ug/what-is.html"
+  },
+  "svc-aws-glue": {
+    "q": "What is AWS Glue?",
+    "a": "Glue is a serverless service for finding, preparing and moving data, for example copying a database's tables into S3 for analysis. Its crawlers read your data and record the tables and columns they find in the Glue Data Catalog, so services like Athena and EMR can query it. ETL (extract, transform, load) jobs, which can run on Apache Spark, clean and reshape the data on a schedule, on demand or when an event happens.",
+    "more": "https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html"
+  },
+  "svc-amazon-kinesis-data-streams": {
+    "q": "What is Amazon Kinesis Data Streams?",
+    "a": "Kinesis Data Streams carries a continuous flow of records, such as app logs or clicks on a website, from the programs that write them to the programs that read them. A record can usually be read less than a second after it's written. Several apps can read the same stream on their own: one might keep running totals for a live dashboard while another archives the data in S3.",
+    "more": "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+  },
+  "svc-amazon-data-firehose": {
+    "q": "What is Amazon Data Firehose?",
+    "a": "Data Firehose delivers streaming data, such as a web server's logs, to a destination like S3, Redshift, OpenSearch Service or an HTTP endpoint. There's no consumer program to write and nothing to run: producers send records to a Firehose stream, and Firehose collects them up to a set size or time, then delivers them. It can also transform the data on the way.",
+    "more": "https://docs.aws.amazon.com/firehose/latest/dev/what-is-this-service.html"
+  },
+  "svc-amazon-redshift": {
+    "q": "What is Amazon Redshift?",
+    "a": "Redshift is AWS's data warehouse: a database built for analysis, such as reports over years of sales, that can hold petabytes. You query it with SQL, from the Redshift query editor or the business intelligence tools you already use. With Redshift Serverless, AWS sets up the capacity and scales it to the work, so there's no cluster to size; you can also run provisioned clusters and manage them yourself.",
+    "more": "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html"
+  },
+  "svc-amazon-opensearch-service": {
+    "q": "What is Amazon OpenSearch Service?",
+    "a": "OpenSearch Service runs OpenSearch clusters for you. OpenSearch is an open-source search and analytics engine, used for search and for log analytics, such as finding every error an app logged in the last hour. AWS calls each cluster a domain: you choose the type and number of servers and how much storage they get, and AWS launches it and replaces servers that fail. It can also run legacy Elasticsearch, up to version 7.10.",
+    "more": "https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html"
+  },
+  "svc-amazon-emr": {
+    "q": "What is Amazon EMR?",
+    "a": "EMR, which used to be called Elastic MapReduce, runs open-source big data tools such as Apache Spark and Apache Hadoop on a cluster of servers that AWS manages. Teams use it to process and analyze very large amounts of data, for example turning a day of raw logs in S3 into summary tables for reports. It can also move large amounts of data into and out of S3 and DynamoDB.",
+    "more": "https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html"
+  },
+  "svc-amazon-managed-streaming-for-apache-kafka": {
+    "q": "What is Amazon MSK?",
+    "a": "MSK (Managed Streaming for Apache Kafka) runs Apache Kafka, an open-source platform for streaming data, where producers write records to topics and consumers read them. MSK uses open-source Kafka versions, so existing Kafka code and tools work unchanged. It fixes or replaces a broker (one of the cluster's servers) when it fails, and with MSK Serverless there's no cluster capacity to manage.",
+    "more": "https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html"
+  },
+  "svc-amazon-quick": {
+    "q": "What is Amazon Quick?",
+    "a": "Amazon Quick is an AI service you use by chatting in plain language. Its AI agents analyze data, automate tasks, run research and build web apps, working from the data sources and apps you connect to it. Quick grew out of Amazon QuickSight, whose dashboards and business intelligence are the part of Quick called Quick Sight, and existing QuickSight APIs keep working.",
+    "more": "https://docs.aws.amazon.com/quicksight/latest/user/welcome.html"
+  },
+  "svc-aws-lake-formation": {
+    "q": "What is AWS Lake Formation?",
+    "a": "Lake Formation controls who can see which data in a data lake, meaning files in S3 that the Glue Data Catalog describes as databases and tables. On top of IAM, it adds its own permissions on databases, tables, columns, rows or even single cells, granted and revoked much like permissions in a SQL database, and services such as Athena, EMR and Glue enforce them. It can also share data with other AWS accounts.",
+    "more": "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html"
+  },
+  "svc-amazon-simple-queue-service": {
+    "q": "What is Amazon SQS?",
+    "a": "SQS (Simple Queue Service) is a message queue: one part of a system puts messages in, and another takes them out and works through them when it's ready. For example, a web server can queue a job to email a receipt and answer the user right away, while a worker sends the email. A message being worked on is hidden from other workers, and if it isn't deleted before a timeout runs out, it comes back so another worker can try.",
+    "more": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+  },
+  "svc-amazon-simple-notification-service": {
+    "q": "What is Amazon SNS?",
+    "a": "SNS (Simple Notification Service) passes messages published to a topic on to that topic's subscribers. Subscribers can be programs, such as SQS queues, Lambda functions or HTTPS endpoints, or people, by email, text message or mobile push notification. For example, an order service can publish one message per order, and SNS hands one copy to a queue for shipping and another to a queue for reports.",
+    "more": "https://docs.aws.amazon.com/sns/latest/dg/welcome.html"
+  }
+}

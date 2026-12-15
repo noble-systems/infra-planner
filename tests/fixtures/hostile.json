@@ -1,0 +1,865 @@
+{
+ "format": "infra-planner",
+ "version": 1,
+ "id": "starter",
+ "title": "Hostile file",
+ "created": 1793775265051,
+ "updated": 1793775265051,
+ "page": {
+  "eyebrow": "Example walkthrough",
+  "intro": "Pick a request and press **Send request**. The blue dot shows what's moving at each step. Hover over or tap any part of the map to see what it does here. The **?** after a name explains what that kind of part is, for anyone new to AWS.",
+  "caption": "An example layout. The site's address, its files, its servers and its database each sit where AWS diagrams usually put them.",
+  "footer": "Icons are the official AWS Architecture Icons.",
+  "legendSolid": "Request or data",
+  "legendDashed": "Lookup, attachment or control",
+  "legendDot": "What's moving",
+  "legendQ": "What a part is",
+  "sendLabel": "Send request",
+  "againLabel": "Send again",
+  "detailsTitle": "The request at this step",
+  "detailsNote": "Hostnames, addresses, IDs and sizes are examples.",
+  "partsTitle": "Every part, in plain words",
+  "partsIntro": "What each part on the map does. Select a name to find it on the map, or the **?** beside it for what that kind of part is.",
+  "backLabel": "How it's used here",
+  "docsLabel": "More in the AWS docs"
+ },
+ "areas": [
+  {
+   "id": "cloud",
+   "preset": "cloud",
+   "x": 200,
+   "y": 40,
+   "w": 1110,
+   "h": 800,
+   "label": [
+    "AWS Cloud"
+   ]
+  },
+  {
+   "id": "region",
+   "preset": "region",
+   "x": 400,
+   "y": 100,
+   "w": 890,
+   "h": 720,
+   "label": [
+    "US East (N. Virginia) us-east-1"
+   ]
+  },
+  {
+   "id": "vpc",
+   "preset": "vpc",
+   "x": 620,
+   "y": 160,
+   "w": 650,
+   "h": 640,
+   "label": [
+    "VPC"
+   ],
+   "card": "\"]"
+  },
+  {
+   "id": "aza",
+   "preset": "az",
+   "x": 645,
+   "y": 200,
+   "w": 290,
+   "h": 580,
+   "label": [
+    "Availability Zone A"
+   ],
+   "card": "az"
+  },
+  {
+   "id": "azb",
+   "preset": "az",
+   "x": 955,
+   "y": 200,
+   "w": 290,
+   "h": 580,
+   "label": [
+    "Availability Zone B"
+   ],
+   "card": "az"
+  },
+  {
+   "id": "puba",
+   "preset": "public",
+   "x": 655,
+   "y": 235,
+   "w": 270,
+   "h": 185,
+   "label": [
+    "Public subnet"
+   ],
+   "card": "pub"
+  },
+  {
+   "id": "pubb",
+   "preset": "public",
+   "x": 965,
+   "y": 235,
+   "w": 270,
+   "h": 185,
+   "label": [
+    "Public subnet"
+   ],
+   "card": "pub"
+  },
+  {
+   "id": "priva",
+   "preset": "private",
+   "x": 655,
+   "y": 435,
+   "w": 270,
+   "h": 330,
+   "label": [
+    "Private subnet"
+   ],
+   "card": "priv"
+  },
+  {
+   "id": "privb",
+   "preset": "private",
+   "x": 965,
+   "y": 435,
+   "w": 270,
+   "h": 330,
+   "label": [
+    "Private subnet"
+   ],
+   "card": "priv"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "users",
+   "icon": "gen-users",
+   "x": 90,
+   "y": 330,
+   "label": [
+    "Visitors",
+    "(web browser)"
+   ]
+  },
+  {
+   "id": "r53",
+   "icon": "svc-amazon-route-53",
+   "x": 300,
+   "y": 150,
+   "label": [
+    "Route 53"
+   ]
+  },
+  {
+   "id": "cf",
+   "icon": "svc-amazon-cloudfront",
+   "x": 300,
+   "y": 330,
+   "label": [
+    "Amazon",
+    "CloudFront"
+   ]
+  },
+  {
+   "id": "bucket",
+   "icon": "res-amazon-simple-storage-service-bucket",
+   "x": 500,
+   "y": 560,
+   "label": [
+    "S3 bucket",
+    "(images, scripts)"
+   ]
+  },
+  {
+   "id": "igw",
+   "icon": "res-amazon-vpc-internet-gateway",
+   "x": 620,
+   "y": 330,
+   "label": [
+    "Internet",
+    "gateway"
+   ],
+   "labelAt": "left",
+   "labelDy": -30
+  },
+  {
+   "id": "alb",
+   "icon": "res-elastic-load-balancing-application-load-balancer",
+   "x": 945,
+   "y": 330,
+   "label": [
+    "Application Load Balancer"
+   ],
+   "labelDx": 155,
+   "box": {
+    "w": 540,
+    "h": 130,
+    "color": "purple",
+    "items": [
+     {
+      "x": 115,
+      "caption": "node in AZ A"
+     },
+     {
+      "x": 425,
+      "caption": "node in AZ B"
+     }
+    ]
+   }
+  },
+  {
+   "id": "appa",
+   "icon": "res-amazon-ec2-instance",
+   "x": 790,
+   "y": 520,
+   "label": [
+    "App server"
+   ],
+   "card": "app"
+  },
+  {
+   "id": "appb",
+   "icon": "res-amazon-ec2-instance",
+   "x": 1100,
+   "y": 520,
+   "label": [
+    "App server"
+   ],
+   "card": "app"
+  },
+  {
+   "id": "dbp",
+   "icon": "svc-amazon-rds",
+   "x": 790,
+   "y": 690,
+   "label": [
+    "Database",
+    "primary"
+   ]
+  },
+  {
+   "id": "dbs",
+   "icon": "svc-amazon-rds",
+   "x": 1100,
+   "y": 690,
+   "label": [
+    "Database",
+    "standby"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "id": "dns",
+   "from": {
+    "id": "users",
+    "side": "t",
+    "at": 0
+   },
+   "to": {
+    "id": "r53",
+    "side": "l",
+    "at": 0
+   },
+   "points": [
+    [
+     90,
+     150
+    ]
+   ],
+   "arrow": "both",
+   "notes": [
+    {
+     "id": "t0",
+     "text": "DNS lookup",
+     "x": 150,
+     "y": 141,
+     "anchor": "middle"
+    }
+   ],
+   "dashed": true
+  },
+  {
+   "id": "web",
+   "from": {
+    "id": "users",
+    "side": "r",
+    "at": 0
+   },
+   "to": {
+    "id": "cf",
+    "side": "l",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": [
+    {
+     "id": "t1",
+     "text": "HTTPS",
+     "x": 195,
+     "y": 321,
+     "anchor": "middle"
+    }
+   ]
+  },
+  {
+   "id": "static",
+   "from": {
+    "id": "cf",
+    "side": "b",
+    "at": 0
+   },
+   "to": {
+    "id": "bucket",
+    "side": "l",
+    "at": 0
+   },
+   "points": [
+    [
+     300,
+     560
+    ]
+   ],
+   "arrow": "end",
+   "notes": [
+    {
+     "id": "t2",
+     "text": "images and scripts",
+     "x": 310,
+     "y": 590,
+     "anchor": "start"
+    }
+   ]
+  },
+  {
+   "id": "origin",
+   "from": {
+    "id": "cf",
+    "side": "r",
+    "at": 0
+   },
+   "to": {
+    "id": "igw",
+    "side": "l",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": [
+    {
+     "id": "t3",
+     "text": "page requests",
+     "x": 460,
+     "y": 321,
+     "anchor": "middle"
+    }
+   ]
+  },
+  {
+   "id": "in",
+   "from": {
+    "id": "igw",
+    "side": "r",
+    "at": 0
+   },
+   "to": {
+    "id": "alb",
+    "side": "l",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": []
+  },
+  {
+   "id": "toa",
+   "from": {
+    "id": "alb",
+    "side": "b",
+    "at": -155
+   },
+   "to": {
+    "id": "appa",
+    "side": "t",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": []
+  },
+  {
+   "id": "tob",
+   "from": {
+    "id": "alb",
+    "side": "b",
+    "at": 155
+   },
+   "to": {
+    "id": "appb",
+    "side": "t",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": []
+  },
+  {
+   "id": "sqla",
+   "from": {
+    "id": "appa",
+    "side": "b",
+    "at": 0
+   },
+   "to": {
+    "id": "dbp",
+    "side": "t",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": [
+    {
+     "id": "t4",
+     "text": "SQL",
+     "x": 800,
+     "y": 632,
+     "anchor": "start"
+    }
+   ]
+  },
+  {
+   "id": "sqlb",
+   "from": {
+    "id": "appb",
+    "side": "b",
+    "at": 0
+   },
+   "to": {
+    "id": "dbp",
+    "side": "t",
+    "at": 30
+   },
+   "points": [
+    [
+     1100,
+     621
+    ],
+    [
+     814,
+     621
+    ]
+   ],
+   "arrow": "end",
+   "notes": []
+  },
+  {
+   "id": "repl",
+   "from": {
+    "id": "dbp",
+    "side": "r",
+    "at": 0
+   },
+   "to": {
+    "id": "dbs",
+    "side": "l",
+    "at": 0
+   },
+   "points": [],
+   "arrow": "end",
+   "notes": [
+    {
+     "id": "t5",
+     "text": "copies every change",
+     "x": 945,
+     "y": 681,
+     "anchor": "middle"
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "from": {
+    "id": "appa",
+    "side": "r",
+    "at": 18
+   },
+   "to": {
+    "id": "dbs",
+    "side": "t",
+    "at": -20
+   },
+   "points": [
+    [
+     1080,
+     538
+    ]
+   ],
+   "arrow": "end",
+   "notes": [
+    {
+     "id": "t6",
+     "text": "after failover",
+     "x": 1004,
+     "y": 588,
+     "anchor": "middle"
+    }
+   ],
+   "hidden": true
+  }
+ ],
+ "cards": {
+  "users": {
+   "name": "Visitors",
+   "kind": "Outside AWS",
+   "what": "People opening the site in a web browser.",
+   "basic": null
+  },
+  "r53": {
+   "name": "Amazon Route 53",
+   "kind": "DNS",
+   "what": "Holds the site's DNS records, so `www.example.com` leads to CloudFront."
+  },
+  "cf": {
+   "name": "Amazon CloudFront",
+   "kind": "Content delivery",
+   "what": "Serves the site from locations close to each visitor, and keeps copies of files that don't change often, so most of them never reach the servers.",
+   "basic": "xevil"
+  },
+  "bucket": {
+   "name": "S3 bucket",
+   "kind": "Object storage",
+   "what": "Holds the site's images, scripts and style sheets. CloudFront is the only thing allowed to read it.",
+   "basic": "xevil2"
+  },
+  "igw": {
+   "name": "Internet gateway",
+   "kind": "Network edge",
+   "what": "Connects the VPC to the internet. Requests for the app come in through it."
+  },
+  "alb": {
+   "name": "Application Load Balancer",
+   "kind": "Front door",
+   "what": "Spreads requests across the app servers in both zones, and skips any server that fails its health check."
+  },
+  "app": {
+   "name": "App server",
+   "kind": "EC2 instance",
+   "what": "Runs the site's code. There's one in each zone, so the site keeps running if one zone has a problem."
+  },
+  "dbp": {
+   "name": "Database, primary",
+   "kind": "Amazon RDS",
+   "what": "The database the app reads from and writes to."
+  },
+  "dbs": {
+   "name": "Database, standby",
+   "kind": "Amazon RDS",
+   "what": "A copy of the primary in the other zone. It can't answer queries until it takes over from a failed primary."
+  },
+  "az": {
+   "name": "Availability Zone",
+   "kind": "Zone",
+   "what": "The app has a server and a copy of the database in each of two zones."
+  },
+  "pub": {
+   "name": "Public subnet",
+   "kind": "Subnet",
+   "what": "Holds the load balancer's nodes, the only part of the app that the internet can reach."
+  },
+  "priv": {
+   "name": "Private subnet",
+   "kind": "Subnet",
+   "what": "Holds the app servers and the database. Nothing on the internet can connect to them directly."
+  },
+  "\"]": {
+   "name": "Odd key",
+   "kind": "",
+   "what": "A card key built to break a selector."
+  }
+ },
+ "groups": [],
+ "basics": {
+  "xevil": {
+   "q": "Evil\" onmouseover=\"window.__pwned=1\" x=\"",
+   "a": "Some text.",
+   "more": "javascript:window.__pwned=2",
+   "src": "More"
+  },
+  "xevil2": {
+   "q": "Second",
+   "a": "Text.",
+   "more": "https://example.com/\" onmouseover=\"window.__pwned=3\" x=\""
+  }
+ },
+ "flows": [
+  {
+   "id": "home",
+   "name": "Load the home page",
+   "summary": "A visitor opens the site. Static files come from CloudFront, and the page itself from an app server.",
+   "steps": [
+    {
+     "id": "s0",
+     "title": "Find the site's address",
+     "on": [
+      "users",
+      "r53"
+     ],
+     "links": [
+      "dns"
+     ],
+     "moves": [
+      {
+       "kind": "pulse",
+       "route": [
+        "users",
+        "r53"
+       ]
+      }
+     ],
+     "text": "The visitor types `www.example.com`. The browser asks DNS for its address, and Route 53 answers with CloudFront's."
+    },
+    {
+     "id": "s1",
+     "title": "Static files come from the edge",
+     "on": [
+      "users",
+      "cf",
+      "bucket"
+     ],
+     "links": [
+      "web",
+      "static"
+     ],
+     "moves": [
+      {
+       "kind": "move",
+       "route": [
+        "users",
+        "cf"
+       ]
+      },
+      {
+       "kind": "pulse",
+       "route": [
+        "cf",
+        "bucket"
+       ]
+      }
+     ],
+     "text": "The browser asks CloudFront for the page's images and scripts. CloudFront answers from its own copy, and only asks the S3 bucket when it doesn't have one yet.",
+     "details": {
+      "rows": [
+       [
+        "Where",
+        "Between the browser and CloudFront"
+       ],
+       [
+        "Carried as",
+        "HTTPS"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "s2",
+     "title": "The page request goes to the app",
+     "on": [
+      "cf",
+      "igw",
+      "alb"
+     ],
+     "links": [
+      "origin",
+      "in"
+     ],
+     "moves": [
+      {
+       "kind": "move",
+       "route": [
+        "cf",
+        "igw",
+        "alb"
+       ]
+      }
+     ],
+     "text": "CloudFront can't keep a copy of the page itself, because it's different for each visitor, so it passes the request on. It enters the VPC through the internet gateway and reaches the load balancer."
+    },
+    {
+     "id": "s3",
+     "title": "A server builds the page",
+     "on": [
+      "alb",
+      "appa"
+     ],
+     "links": [
+      "toa"
+     ],
+     "moves": [
+      {
+       "kind": "move",
+       "route": [
+        "alb",
+        "appa"
+       ]
+      }
+     ],
+     "text": "The load balancer picks a healthy app server, here the one in zone A, and forwards the request to it."
+    },
+    {
+     "id": "s4",
+     "title": "The server asks the database",
+     "on": [
+      "appa",
+      "dbp",
+      "dbs"
+     ],
+     "links": [
+      "sqla",
+      "repl"
+     ],
+     "moves": [
+      {
+       "kind": "pulse",
+       "route": [
+        "appa",
+        "dbp"
+       ]
+      }
+     ],
+     "text": "The server reads what the page needs from the primary database. Any change it writes is copied to the standby in zone B as well.",
+     "details": {
+      "rows": [
+       [
+        "Where",
+        "Inside the VPC, in a private subnet"
+       ],
+       [
+        "Carried as",
+        "SQL over the database's own protocol"
+       ]
+      ],
+      "code": "SELECT title, body FROM pages\n WHERE slug = 'home';"
+     }
+    },
+    {
+     "id": "s5",
+     "title": "The page goes back",
+     "on": [
+      "appa",
+      "alb",
+      "igw",
+      "cf",
+      "users"
+     ],
+     "links": [
+      "toa",
+      "in",
+      "origin",
+      "web"
+     ],
+     "moves": [
+      {
+       "kind": "move",
+       "route": [
+        "appa",
+        "alb",
+        "igw",
+        "cf",
+        "users"
+       ]
+      }
+     ],
+     "text": "The answer goes back the way the request came, and the browser shows the page."
+    }
+   ]
+  },
+  {
+   "id": "failover",
+   "name": "The database fails over",
+   "summary": "The primary database fails, and the standby in the other zone takes its place.",
+   "steps": [
+    {
+     "id": "s6",
+     "title": "Normal running",
+     "on": [
+      "dbp",
+      "dbs"
+     ],
+     "links": [
+      "repl"
+     ],
+     "moves": [],
+     "at": "dbp",
+     "text": "The primary in zone A answers the app's queries, and the standby in zone B keeps a copy of every change."
+    },
+    {
+     "id": "s7",
+     "title": "The primary fails",
+     "on": [
+      "dbp"
+     ],
+     "links": [],
+     "moves": [],
+     "at": "dbp",
+     "down": [
+      "dbp"
+     ],
+     "text": "Something goes wrong in zone A, and the primary stops answering. Queries from the app servers fail for now."
+    },
+    {
+     "id": "s8",
+     "title": "RDS promotes the standby",
+     "on": [
+      "dbs"
+     ],
+     "links": [],
+     "moves": [],
+     "at": "dbs",
+     "down": [
+      "dbp"
+     ],
+     "relabel": {
+      "dbs": [
+       "Database",
+       "new primary"
+      ]
+     },
+     "text": "RDS makes the standby the new primary and points the database's address at it. AWS says this usually takes one to two minutes."
+    },
+    {
+     "id": "s9",
+     "title": "The servers reconnect",
+     "on": [
+      "appa",
+      "dbs"
+     ],
+     "links": [
+      "after"
+     ],
+     "moves": [
+      {
+       "kind": "pulse",
+       "route": [
+        "appa",
+        "dbs"
+       ]
+      }
+     ],
+     "down": [
+      "dbp"
+     ],
+     "relabel": {
+      "dbs": [
+       "Database",
+       "new primary"
+      ]
+     },
+     "showHidden": true,
+     "text": "The app servers connect to the same address as before and reach the new primary. Requests that were in flight during the switch fail and have to be tried again."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-share/
+vendor/
+tests/e2e/out/
+*.log
+.DS_Store
+.claude
+docs/
+mockups/

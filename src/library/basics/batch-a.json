@@ -1,0 +1,147 @@
+{
+  "svc-amazon-ec2": {
+    "q": "What is Amazon EC2?",
+    "a": "EC2 (Elastic Compute Cloud) lets you start virtual servers, called instances, in AWS's data centers. You pick an instance type, which sets the CPU, memory and other hardware, and an AMI (Amazon Machine Image), a template with the operating system and any software the server starts with. You can launch as many instances as you need and remove them when usage drops. Most On-Demand Instances are billed by the second, with a one-minute minimum.",
+    "more": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html"
+  },
+  "svc-aws-lambda": {
+    "q": "What is AWS Lambda?",
+    "a": "Lambda runs your code without servers for you to set up or patch. You write a function and connect it to a trigger, such as a request through API Gateway or a message arriving in an SQS (Simple Queue Service) queue, and Lambda runs the function in response. It starts more copies of the function as more events come in. AWS now calls this kind an event function. You pay for each request and for the time your code runs, at a rate set by the memory you give it.",
+    "more": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"
+  },
+  "svc-aws-fargate": {
+    "q": "What is AWS Fargate?",
+    "a": "Fargate runs containers for Amazon ECS or Amazon EKS on computers that AWS supplies, so there are no servers for you to choose, scale or patch. You set how much CPU and memory each task needs, and each ECS task or EKS pod runs in its own dedicated environment. You pay for the compute you use, with nothing up front.",
+    "more": "https://aws.amazon.com/fargate/"
+  },
+  "svc-aws-elastic-beanstalk": {
+    "q": "What is AWS Elastic Beanstalk?",
+    "a": "Elastic Beanstalk takes your web app's code and sets up the AWS resources to run it. You upload the code, for example a Python or Node.js app, and it creates the EC2 instances or EKS cluster it runs on, configures load balancing, sets up health monitoring and scales the environment for you. Elastic Beanstalk itself costs nothing extra; you pay only for the AWS resources your app uses.",
+    "more": "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html"
+  },
+  "svc-aws-app-runner": {
+    "q": "What is AWS App Runner?",
+    "a": "App Runner turns source code or a container image into a running web app, without you picking a compute service or setting up AWS resources. It connects to your code or image repository and can deploy again each time a commit or a new image is pushed, and it runs fewer instances when traffic is low. AWS no longer takes new App Runner customers. Existing ones can keep using it, and AWS points everyone else to Amazon ECS Express Mode.",
+    "more": "https://docs.aws.amazon.com/apprunner/latest/dg/what-is-apprunner.html"
+  },
+  "svc-aws-batch": {
+    "q": "What is AWS Batch?",
+    "a": "AWS Batch runs batch jobs, such as simulations, data analysis or machine learning training, that need a lot of computing power. You package each job as a container and submit it to a queue, and Batch schedules the jobs, starts the EC2 instances or Fargate capacity they need and spreads the work across it. There's no batch software to install or manage.",
+    "more": "https://docs.aws.amazon.com/batch/latest/userguide/what-is-batch.html"
+  },
+  "svc-amazon-lightsail": {
+    "q": "What is Amazon Lightsail?",
+    "a": "Lightsail bundles what a website or web app needs, for a predictable monthly price: virtual private servers, managed databases, load balancers, storage, DNS and backups. When you create a server, you can start from an image with an app already installed, such as WordPress, or a stack such as LAMP (Linux, Apache, MySQL or MariaDB, PHP). Each server has a built-in firewall, and a Lightsail project can still reach other AWS services through VPC peering.",
+    "more": "https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html"
+  },
+  "svc-amazon-ec2-auto-scaling": {
+    "q": "What is Amazon EC2 Auto Scaling?",
+    "a": "EC2 Auto Scaling keeps the right number of EC2 instances running for your app's load. You create an Auto Scaling group of instances, and scaling policies launch more as demand grows and terminate some as it drops, within a minimum and maximum you set. An instance that fails its health checks gets replaced, and if you use a load balancer, new instances are registered with it automatically. There's no extra fee; you pay for the instances and other resources used.",
+    "more": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html"
+  },
+  "svc-amazon-elastic-kubernetes-service": {
+    "q": "What is Amazon EKS?",
+    "a": "EKS (Elastic Kubernetes Service) runs Kubernetes for you. Kubernetes is open-source software for running containers on a group of machines, called nodes, and its control plane schedules the work onto them. AWS runs and scales the control plane. You supply the nodes, such as EC2 instances, or let EKS Auto Mode manage them for an extra fee, and those resources are billed on top of the per-cluster EKS charge.",
+    "more": "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html"
+  },
+  "svc-amazon-cloudfront": {
+    "q": "What is Amazon CloudFront?",
+    "a": "CloudFront is AWS's CDN (content delivery network). You set up a distribution that names your origin, such as an S3 bucket or a web server, and CloudFront keeps copies of its files in data centers around the world called edge locations. Each request goes to the edge location with the least delay for that user, and files it doesn't have, or whose copy has expired, come from the origin. You pay for the data sent and the requests, or a flat monthly price on one of its plans.",
+    "more": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html"
+  },
+  "res-amazon-cloudfront-edge-location": {
+    "q": "What is a CloudFront edge location?",
+    "a": "An edge location, also called a point of presence or POP, is one of CloudFront's sites around the world that serves cached files to nearby users. DNS sends each request to the edge location that can serve it best, normally the nearest one by delay. If the file is cached there, it goes straight back. If not, the edge location usually asks a larger regional edge cache, which asks your origin if it needs to, and both keep a copy for next time.",
+    "more": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/HowCloudFrontWorks.html"
+  },
+  "svc-amazon-api-gateway": {
+    "q": "What is Amazon API Gateway?",
+    "a": "API Gateway is a managed front door for your APIs. Clients send requests to it, at your own domain such as `api.example.com` if you set one up, and it passes each one to the backend you choose, such as a Lambda function or an app on EC2. On the way, it can check who's calling and log the request to CloudWatch. You can make REST and HTTP APIs with it, and WebSocket APIs for two-way connections.",
+    "more": "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html"
+  },
+  "svc-elastic-load-balancing": {
+    "q": "What is Elastic Load Balancing?",
+    "a": "A load balancer is the one place clients connect to, and it spreads their traffic across several targets, such as EC2 instances or containers, normally sending it only to the healthy ones. Elastic Load Balancing is AWS's family of load balancers, and it scales each one as traffic changes. Application Load Balancers handle HTTP and HTTPS, Network Load Balancers handle TCP and UDP, and Gateway Load Balancers send traffic through virtual appliances such as firewalls. Classic Load Balancers are the previous generation, and AWS recommends moving off them.",
+    "more": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html"
+  },
+  "res-elastic-load-balancing-network-load-balancer": {
+    "q": "What is a Network Load Balancer?",
+    "a": "A Network Load Balancer spreads TCP and UDP traffic across targets, such as EC2 instances, containers or IP addresses. It works at layer 4 of the network, forwarding connections by protocol and port, and each TCP connection stays with one target for as long as it's open. It has a static IP address in each Availability Zone you turn on, and it can handle millions of requests per second.",
+    "more": "https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html"
+  },
+  "res-elastic-load-balancing-gateway-load-balancer": {
+    "q": "What is a Gateway Load Balancer?",
+    "a": "A Gateway Load Balancer passes network traffic through a group of virtual appliances, such as firewalls or intrusion detection systems, so they can inspect it. Route tables send the traffic to a Gateway Load Balancer endpoint, the load balancer hands it to one of the appliances, and it then goes back to the VPC it came from. It works at layer 3, taking in all IP packets on all ports, and keeps each flow on the same appliance.",
+    "more": "https://docs.aws.amazon.com/elasticloadbalancing/latest/gateway/introduction.html"
+  },
+  "svc-aws-transit-gateway": {
+    "q": "What is AWS Transit Gateway?",
+    "a": "AWS Transit Gateway is a central hub that connects VPCs and your own networks outside AWS. You attach VPCs, VPN connections or Direct Connect to it, and its route tables decide where each packet goes by its destination address. Transit gateways in different Regions can be peered together. AWS charges for each attachment by the hour and for the traffic the gateway processes.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html"
+  },
+  "svc-aws-direct-connect": {
+    "q": "What is AWS Direct Connect?",
+    "a": "Direct Connect links your own network to AWS with a fiber-optic cable, so the traffic doesn't pass through an internet provider. The cable runs from your router to an AWS router at a Direct Connect location; either your equipment sits there, or a partner connects you. Over it you set up virtual interfaces: a private one reaches a VPC, and a public one reaches AWS services such as S3. AWS charges for the port by the hour and for data sent out.",
+    "more": "https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html"
+  },
+  "svc-aws-site-to-site-vpn": {
+    "q": "What is AWS Site-to-Site VPN?",
+    "a": "Site-to-Site VPN joins your own network, for example an office network, to a VPC through encrypted IPsec (Internet Protocol security) tunnels. A device or program on your side, the customer gateway device, holds one end, and a virtual private gateway on the VPC, or a transit gateway, holds the other. Each connection has two tunnels, so one can carry traffic while the other is down. AWS charges for each hour the connection is available.",
+    "more": "https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html"
+  },
+  "svc-aws-client-vpn": {
+    "q": "What is AWS Client VPN?",
+    "a": "Client VPN lets people reach private resources in a VPC, or in your own network, from their own computers wherever they are. Each user runs an OpenVPN-based VPN app with a configuration file you hand out, and it opens an encrypted TLS connection to a Client VPN endpoint that AWS manages. Users sign in, for example with Active Directory or a certificate, and authorization rules decide which networks each group can reach. AWS charges by the hour for each network associated with the endpoint and for each connection.",
+    "more": "https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/what-is.html"
+  },
+  "svc-aws-global-accelerator": {
+    "q": "What is AWS Global Accelerator?",
+    "a": "Global Accelerator gives your app a set of static IP addresses, two for IPv4, that AWS announces from its edge network around the world. With a standard accelerator, users' traffic crosses the AWS global network to your endpoints, such as load balancers or EC2 instances, in the Region nearest to them, and it normally goes only to healthy endpoints. The addresses stay with the accelerator for as long as it exists, and you lose them if you delete it.",
+    "more": "https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html"
+  },
+  "svc-aws-privatelink": {
+    "q": "What is AWS PrivateLink?",
+    "a": "PrivateLink connects your VPC privately to a service, as if the service were inside the VPC. You create a VPC endpoint for it, and your private subnets can then reach the service with no internet gateway, NAT gateway or public IP address. The service can be an AWS service, one run by another AWS account, a partner's product, or a resource such as a database. You can also offer your own service to other AWS customers this way.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html"
+  },
+  "svc-amazon-vpc-lattice": {
+    "q": "What is Amazon VPC Lattice?",
+    "a": "VPC Lattice connects the small services that make up an app, even across VPCs and AWS accounts. You add services to a service network, and a client in a VPC associated with that network can call a service by its DNS name, if it's allowed to. Services can run on EC2 instances, containers or Lambda, so a payment service on EC2 can call a billing service in Lambda. You pay for how long each service exists, the data it carries and its requests.",
+    "more": "https://docs.aws.amazon.com/vpc-lattice/latest/ug/what-is-vpc-lattice.html"
+  },
+  "svc-aws-cloud-map": {
+    "q": "What is AWS Cloud Map?",
+    "a": "Cloud Map is a directory of the services and resources your app depends on, under names you choose. When your app adds a resource, such as another web server, your code registers it in Cloud Map with the details needed to reach it, and other code finds it by name with an API call or a DNS query. If you turn on health checks, Cloud Map normally returns only healthy instances. You pay for what you register and for the API calls that look things up.",
+    "more": "https://docs.aws.amazon.com/cloud-map/latest/dg/what-is-cloud-map.html"
+  },
+  "res-amazon-vpc-endpoints": {
+    "q": "What is a VPC endpoint?",
+    "a": "A VPC endpoint lets resources in a VPC reach a service privately, without an internet gateway or NAT gateway. An interface endpoint, which uses PrivateLink, puts a network interface with a private IP address in each subnet you choose, and traffic to the service goes through it and stays on the AWS network. A gateway endpoint works differently: it adds a route to the subnets' route tables, and it only reaches S3 or DynamoDB.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/privatelink/concepts.html"
+  },
+  "res-amazon-vpc-peering-connection": {
+    "q": "What is a VPC peering connection?",
+    "a": "A VPC peering connection joins two VPCs so that resources in each can reach the other using private IP addresses, as if they were on the same network. The two VPCs can belong to different AWS accounts and sit in different Regions. It isn't a gateway or a VPN and doesn't rely on separate hardware, and it has no single point of failure or bandwidth bottleneck. Creating one is free, but data that crosses Availability Zones or Regions is charged.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html"
+  },
+  "res-amazon-vpc-network-access-control-list": {
+    "q": "What is a network ACL?",
+    "a": "A network ACL (access control list) is a firewall for a whole subnet. Each subnet has exactly one, the VPC's default unless you assign another, and it checks traffic entering and leaving the subnet against numbered rules: the lowest-numbered rule that matches allows or denies it. It's stateless, so reply traffic needs a rule of its own. A security group is attached to resources rather than subnets, and replies to traffic it allows get back on their own.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html"
+  },
+  "res-amazon-vpc-flow-logs": {
+    "q": "What are VPC Flow Logs?",
+    "a": "VPC Flow Logs record information about the IP traffic going to and from the network interfaces in a VPC. You can send the records to CloudWatch Logs, S3 or Data Firehose and look through them later, for example to find a security group rule that's blocking traffic you meant to allow. They're collected outside the path of the traffic, so they don't slow the network down. AWS charges for taking in and storing the log data.",
+    "more": "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html"
+  },
+  "res-amazon-vpc-elastic-network-interface": {
+    "q": "What is an elastic network interface?",
+    "a": "An elastic network interface is a virtual network card in a VPC; the console just calls it a network interface. It can hold private IP addresses from its subnet, a public address and its own security groups. Each EC2 instance has a primary one that can't be detached. You can attach more, and moving an extra one to another instance in the same Availability Zone takes its addresses and traffic with it.",
+    "more": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html"
+  },
+  "area-autoscaling": {
+    "q": "What is an Auto Scaling group?",
+    "a": "An Auto Scaling group is a set of EC2 instances that EC2 Auto Scaling treats as one unit; on a diagram it's the box drawn around them. The group launches instances from a launch template until it has the number you asked for, called the desired capacity, and spreads them across the Availability Zones you choose. It checks them regularly and replaces any that become unhealthy. Scaling policies can raise or lower the desired capacity, but never past the minimum and maximum you set.",
+    "more": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/auto-scaling-groups.html"
+  }
+}
